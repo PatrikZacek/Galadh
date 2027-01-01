@@ -1,0 +1,128 @@
+{
+ "schema": "galadh-allocations/1",
+ "study": "O2",
+ "date": "2026-09-27",
+ "unit": "bytes allocated over five measured repetitions",
+ "rows": [
+  {
+   "payloadMiB": 1,
+   "operation": "manifest-verification",
+   "control": false,
+   "repetitions": 5,
+   "before": 10539360,
+   "after": 44368,
+   "wallMillisecondsBefore": 31.7143,
+   "wallMillisecondsAfter": 33.2423
+  },
+  {
+   "payloadMiB": 1,
+   "operation": "has-verified",
+   "control": false,
+   "repetitions": 5,
+   "before": 5262888,
+   "after": 78480,
+   "wallMillisecondsBefore": 15.1089,
+   "wallMillisecondsAfter": 15.2432
+  },
+  {
+   "payloadMiB": 1,
+   "operation": "existing-publication",
+   "control": false,
+   "repetitions": 5,
+   "before": 5267008,
+   "after": 82480,
+   "wallMillisecondsBefore": 29.2234,
+   "wallMillisecondsAfter": 37.0572
+  },
+  {
+   "payloadMiB": 1,
+   "operation": "materialization",
+   "control": false,
+   "repetitions": 5,
+   "before": 10577912,
+   "after": 81272,
+   "wallMillisecondsBefore": 47.9635,
+   "wallMillisecondsAfter": 53.9409
+  },
+  {
+   "payloadMiB": 1,
+   "operation": "retained-read-control",
+   "control": true,
+   "repetitions": 5,
+   "before": 5261440,
+   "after": 5262736,
+   "wallMillisecondsBefore": 20.08,
+   "wallMillisecondsAfter": 16.2263
+  },
+  {
+   "payloadMiB": 1,
+   "operation": "upload-body-pipeline",
+   "control": false,
+   "repetitions": 5,
+   "before": 15242616,
+   "after": 427408,
+   "wallMillisecondsBefore": 50.2052,
+   "wallMillisecondsAfter": 64.5654
+  },
+  {
+   "payloadMiB": 16,
+   "operation": "manifest-verification",
+   "control": false,
+   "repetitions": 5,
+   "before": 167818576,
+   "after": 112544,
+   "wallMillisecondsBefore": 488.2246,
+   "wallMillisecondsAfter": 515.0511
+  },
+  {
+   "payloadMiB": 16,
+   "operation": "has-verified",
+   "control": false,
+   "repetitions": 5,
+   "before": 83898352,
+   "after": 78480,
+   "wallMillisecondsBefore": 242.6224,
+   "wallMillisecondsAfter": 241.1756
+  },
+  {
+   "payloadMiB": 16,
+   "operation": "existing-publication",
+   "control": false,
+   "repetitions": 5,
+   "before": 83902584,
+   "after": 82480,
+   "wallMillisecondsBefore": 451.0484,
+   "wallMillisecondsAfter": 468.2813
+  },
+  {
+   "payloadMiB": 16,
+   "operation": "materialization",
+   "control": false,
+   "repetitions": 5,
+   "before": 167853680,
+   "after": 79728,
+   "wallMillisecondsBefore": 745.5782,
+   "wallMillisecondsAfter": 632.1042
+  },
+  {
+   "payloadMiB": 16,
+   "operation": "retained-read-control",
+   "control": true,
+   "repetitions": 5,
+   "before": 83896296,
+   "after": 83905456,
+   "wallMillisecondsBefore": 249.2581,
+   "wallMillisecondsAfter": 238.739
+  },
+  {
+   "payloadMiB": 16,
+   "operation": "upload-body-pipeline",
+   "control": false,
+   "repetitions": 5,
+   "before": 251305152,
+   "after": 426600,
+   "wallMillisecondsBefore": 574.6195,
+   "wallMillisecondsAfter": 736.3802
+  }
+ ]
+}

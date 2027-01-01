@@ -1,0 +1,36 @@
+{
+ "schema": "galadh-stories/1",
+ "label": "Recorded local demonstration with a simulator. Nothing on this page starts a build or a deployment.",
+ "stories": [
+  {
+   "id": "ship", "title": "Ship the fix", "summary": "Pull request #11 is checked, merged by a person, released and verified.",
+   "steps": [
+    { "id": "ship-1", "title": "A robot disappears", "text": ["R3 leaves with a crate. The service picks R1 to take its place at the stockroom. Then R1 loses its connection.", "Before the fix, the service notices that R1 is gone and sends nobody. R2 is charged, connected and stays in its dock."], "details": ["floor-before"], "links": [["Compare the floor before and after the fix", "#ship-8"]] },
+    { "id": "ship-2", "title": "An agent writes the fix", "text": ["Pull request #11 adds one rule: if the chosen robot goes offline, pick another docked robot. It comes with two new tests.", "Galadh found the pull request and evaluated exactly this commit."], "shots": ["pr11-decision"], "links": [["Read the change on GitHub", "https://github.com/PatrikZacek/saifa-demo/pull/11/files"]] },
+    { "id": "ship-3", "title": "What can this change influence?", "text": ["The edit touches fleet and api. Three other components, arcl, bridge and modbus, do not depend on anything that changed.", "Their earlier results are still valid, so their builds and tests do not run again."], "shots": ["pr11-impact"] },
+    { "id": "ship-4", "title": "What ran and what was reused", "text": ["Nine steps ran. Six were reused from December 21 and keep their original date.", "A step is a unit of work. It is not a requirement and not a test case. Two of these steps ran 31 test cases."], "details": ["steps"] },
+    { "id": "ship-5", "title": "Can it ship?", "text": ["This repository has 17 release requirements. Eight got new evidence, nine relied on earlier results and none stayed open.", "The decision came 90 seconds after the pull request was opened."], "details": ["requirements"] },
+    { "id": "ship-6", "title": "A person merges", "text": ["Galadh does not merge. The founder read the change and merged it.", "The merge commit was evaluated on its own. One requirement got new evidence and 16 used results that already existed. These counts belong to the release stage and are not added to the counts of the pull request."], "shots": ["main11-decision", "main11-steps"] },
+    { "id": "ship-7", "title": "Release 9 is running", "text": ["The engine released the package, deployed it to a local container and read back what was installed. Then it called the running service.", "The new version was recorded as verified 75 seconds after the merge."], "shots": ["release-g9"], "note": "The time of verification comes from the engine's delivery record. The portal page shows the release and its evidence. It does not show the deployment check." },
+    { "id": "ship-8", "title": "R2 takes the job", "text": ["The same situation, before and after the fix. R3 has left with a crate and R1 is offline. The new version sends R2 to the stockroom, so the next crate can be loaded."], "compare": true, "shots": ["sim-before-log", "sim-after-log"], "note": "These images are a local reproduction from January 1, 2027, built from the public commits before and after the fix. The evaluations in the other steps were recorded on December 31, 2026." }
+   ]
+  },
+  {
+   "id": "reject", "title": "Reject the regression", "summary": "Pull request #12 changes one line. It looks harmless and it is wrong.",
+   "steps": [
+    { "id": "reject-1", "title": "One shorter line", "text": ["We made this change wrong on purpose, and the pull request says so.", "Pull request #12 simplifies a check. It no longer asks whether the robot is online, so a robot that lost its connection in its dock counts as available."], "diff": true, "links": [["Read the change on GitHub", "https://github.com/PatrikZacek/saifa-demo/pull/12/files"]] },
+    { "id": "reject-2", "title": "A small edit, two components", "text": ["Only one file in fleet changed. The api component uses fleet, so both have to be checked again."], "shots": ["pr12-impact"] },
+    { "id": "reject-3", "title": "One test fails", "text": ["The fleet suite has 22 tests and one of them failed: Spare_must_still_be_docked_when_the_delay_ends. The nine tests of api passed.", "The counts describe these two suites. They are not a total for the whole repository."], "details": ["failed-test"], "shots": ["pr12-steps"], "excerpt": "Saifa.Fleet.Tests.PolicyTests.Spare_must_still_be_docked_when_the_delay_ends [FAIL]\n  Assert.False() Failure\n  Expected: False\n  Actual:   True", "excerptNote": "Shortened from the recorded test output. Timestamps and the stack trace are left out." },
+    { "id": "reject-4", "title": "The answer is no", "text": ["Two of the 17 requirements are contradicted. Reuse was the same as for the good change, 8 new and 9 reused, and it made no difference to the decision.", "The refusal came 104 seconds after the pull request was opened."], "details": ["refusal", "contradicted"] },
+    { "id": "reject-5", "title": "Release 9 keeps running", "text": ["The pull request was closed without a merge. No release was created from it and release 9 stayed in place.", "Galadh reported the refusal in its own portal. It did not block the merge button on GitHub. That integration is planned."], "details": ["overview"] }
+   ]
+  },
+  {
+   "id": "reuse", "title": "Explore reuse", "summary": "Compare the pull request with the release stage and inspect each requirement.",
+   "steps": [
+    { "id": "reuse-1", "title": "The same 17 requirements, twice", "text": ["The pull request and the release each have to meet all 17 requirements. They are separate decisions with separate counts.", "A reused result is an earlier result whose inputs are still the same. It is not a skipped check. The number of reused results also does not say how many test runs were avoided."], "reuse": true },
+    { "id": "reuse-2", "title": "Why a result could be used again", "text": ["Every reused requirement has a reason. In this change it is always the same one: nothing that changed can influence it."], "details": ["requirements"] }
+   ]
+  }
+ ]
+}

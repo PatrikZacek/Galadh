@@ -1,0 +1,14 @@
+{
+ "schema": "galadh-details/1",
+ "note": "Enlarged parts of the published captures. Boxes are in pixels of the original image: left, top, width, height. The outlines and numbers are added by the site and are not part of the captured interface.",
+ "details": [
+  {"id":"overview","shot":"portal-overview","crop":[534,826,1606,760],"narrow":[534,826,1096,760],"marks":[{"box":[556,921,1562,250],"text":"Pull request #12. Two requirements are contradicted, so the decision is no."},{"box":[556,1177,1562,126],"text":"The merge of pull request #11. One requirement got new evidence and 16 used earlier results."}]},
+  {"id":"steps","shot":"pr11-steps","crop":[0,1205,1968,543],"narrow":[0,1205,1146,543],"marks":[{"box":[20,1220,1928,252],"text":"Ran for this change: 22 tests in fleet and 9 in api, all passed."},{"box":[20,1481,1928,252],"text":"Reused: the original result from December 21, with its real date."}]},
+  {"id":"requirements","shot":"pr11-requirements","crop":[0,2220,1278,446],"narrow":[0,2220,726,446],"marks":[{"box":[18,2235,1242,202],"text":"Executed: the tests of fleet had to run again for this commit."},{"box":[18,2447,1242,204],"text":"Reused: the build of modbus. The reason is “No influence from changed state”."}]},
+  {"id":"failed-test","shot":"pr12-failed-test","crop":[0,0,1915,560],"narrow":[0,0,1350,460],"marks":[{"box":[14,146,1320,62],"text":"The one failed test: Spare_must_still_be_docked_when_the_delay_ends."}]},
+  {"id":"refusal","shot":"pr12-decision","crop":[0,0,2027,1032],"narrow":[0,520,1500,512],"marks":[{"box":[38,552,1932,158],"text":"The reason for the refusal, with the name of the failed test."},{"box":[528,744,958,262],"text":"8 requirements with new evidence and 9 with reused evidence, the same split as for the good change."}]},
+  {"id":"contradicted","shot":"pr12-requirements","crop":[0,1109,1278,1132],"narrow":[0,1109,726,1132],"marks":[{"box":[18,1124,1242,290],"text":"The tests of fleet are not complete, because a required member is not supported."},{"box":[18,2018,1242,208],"text":"That member is the test run of fleet. It has a negative observation: the failed test."}]},
+  {"id":"floor-before","shot":"sim-before-floor","crop":[100,72,1895,1275],"narrow":[100,72,1300,1275],"marks":[{"box":[158,1126,84,136],"text":"R1 has lost its connection."},{"box":[284,1126,88,136],"text":"R2 is charged and connected, and it stays docked."},{"box":[1066,782,84,120],"text":"R3 is taking a crate to the production line."}],"badge":"above"},
+  {"id":"floor-after","shot":"sim-after-floor","crop":[100,72,1895,1275],"narrow":[100,72,1300,1275],"marks":[{"box":[158,1126,84,136],"text":"R1 has lost its connection, as before."},{"box":[658,222,90,124],"text":"R2 has left its dock and waits for the stockroom door."},{"box":[1066,782,84,124],"text":"R3 is taking a crate to the production line, as before."}],"badge":"above"}
+ ]
+}

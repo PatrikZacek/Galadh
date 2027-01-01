@@ -1,0 +1,36 @@
+{
+ "schema": "galadh-recovery/1",
+ "note": "Six scenarios, each executed once in each of eight passes. 48 executions are repetitions of six scenarios, not 48 independent cases.",
+ "scenarios": [
+  {
+   "id": "controller-restart",
+   "name": "Engine restart with stored results",
+   "expected": "The engine keeps stored results, reviews and vetoes, and does not invent new evidence."
+  },
+  {
+   "id": "restart-with-active-work",
+   "name": "Restart while a check is running",
+   "expected": "The engine finds the running check again and does not start a duplicate."
+  },
+  {
+   "id": "confirmed-failure-retry",
+   "name": "Retry after a confirmed failure",
+   "expected": "A retry starts only after the failed attempt is confirmed as finished."
+  },
+  {
+   "id": "uncertain-work",
+   "name": "Attempt with an unknown outcome",
+   "expected": "The engine refuses to approve the change while the outcome is unknown."
+  },
+  {
+   "id": "b1-recovery",
+   "name": "Recovery of the comparison system B1",
+   "expected": "B1 passes its own recovery checks, so the comparison is against a working system."
+  },
+  {
+   "id": "checkpoint-compatibility",
+   "name": "Saved progress from a compatible version",
+   "expected": "Saved progress is accepted when it is compatible and refused when it is not."
+  }
+ ]
+}

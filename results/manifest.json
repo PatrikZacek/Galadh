@@ -1,0 +1,79 @@
+{
+ "schema": "galadh-manifest/1",
+ "description": "Published data files. Text files are hashed with LF line endings.",
+ "transformation": "Selected fields were mapped from an archived private summary dated October 1, 2026. Names were made readable and local paths, log references and internal identifiers were left out. Measured values keep their original precision.",
+ "files": [
+  {
+   "file": "allocations.json",
+   "bytes": 2873,
+   "sha256": "9a693987a5fb6e60596efc9a627d91df8925155e6a941de785591b05727064df",
+   "rows": 12
+  },
+  {
+   "file": "campaigns.json",
+   "bytes": 5940,
+   "sha256": "32b218f7920a1dce5c4d2dcff72f75184a9be70dd5483d0326152305d90ab541",
+   "rows": 4
+  },
+  {
+   "file": "excluded-runs.json",
+   "bytes": 4093,
+   "sha256": "72dcca943d472cccc3575bfdb5bb21bddaf59d619cbd463d34482a9b463d1b0d",
+   "rows": 21
+  },
+  {
+   "file": "history-scaling.json",
+   "bytes": 578,
+   "sha256": "9840a3e4dfa78501daea92915c161bded2741297adccd37b159c4e607be3d18c",
+   "rows": 3
+  },
+  {
+   "file": "metrics.json",
+   "bytes": 2272,
+   "sha256": "371ed4eca469be499490193163a342a6e26effdeac1fde6e8dba742a239160a4",
+   "rows": 11
+  },
+  {
+   "file": "observations.csv",
+   "bytes": 475815,
+   "sha256": "e299894f67f588e4cc9de01914bd968b5ea8638ee7e67656cd13170a8dbdd33c",
+   "rows": 3520
+  },
+  {
+   "file": "observations.json",
+   "bytes": 373727,
+   "sha256": "0f82f9a595073f941f4b67ccc5d1760fa9303f49765cd0b4d5f1a321fc39fc2a",
+   "rows": 320
+  },
+  {
+   "file": "optimization-studies.json",
+   "bytes": 1104,
+   "sha256": "c1014bb1b7764732e57269fba42bf690cea1859ad1b8d4393ab2436ec70f0984",
+   "rows": 6
+  },
+  {
+   "file": "recovery.json",
+   "bytes": 1302,
+   "sha256": "6e1dfa7656a595566b59a4d449722302bd879c7b6e472f06d3484be957259f93",
+   "rows": 6
+  },
+  {
+   "file": "reference.json",
+   "bytes": 65432,
+   "sha256": "191112877da8a6d9510803234d2166dc8a081264125315ddbac70e70db38c59d",
+   "rows": 40
+  },
+  {
+   "file": "saifa.json",
+   "bytes": 18147,
+   "sha256": "621444ac3c64a840e597878de9f61d6b4221a64075d414add23635160ba4a202",
+   "rows": 5
+  },
+  {
+   "file": "scenarios.json",
+   "bytes": 3597,
+   "sha256": "2e542f6477a36f8e2abc596f5cd490be7abf08edef1bab555885a63b4c20af10",
+   "rows": 24
+  }
+ ]
+}

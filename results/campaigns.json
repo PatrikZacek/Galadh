@@ -1,0 +1,313 @@
+{
+ "schema": "galadh-campaigns/1",
+ "campaigns": [
+  {
+   "id": "r6",
+   "name": "R6",
+   "date": "2026-09-20",
+   "buildMode": "Debug",
+   "client": null,
+   "originalMeasurementFiles": "available",
+   "passes": [
+    {
+     "pass": 1,
+     "matchedPairs": 40,
+     "productTests": 135,
+     "b1Tests": 12,
+     "recovery": [
+      {
+       "scenario": "controller-restart",
+       "passed": true
+      },
+      {
+       "scenario": "b1-recovery",
+       "passed": true
+      },
+      {
+       "scenario": "restart-with-active-work",
+       "passed": true
+      },
+      {
+       "scenario": "confirmed-failure-retry",
+       "passed": true
+      },
+      {
+       "scenario": "uncertain-work",
+       "passed": true
+      },
+      {
+       "scenario": "checkpoint-compatibility",
+       "passed": true
+      }
+     ]
+    },
+    {
+     "pass": 2,
+     "matchedPairs": 40,
+     "productTests": 135,
+     "b1Tests": 12,
+     "recovery": [
+      {
+       "scenario": "controller-restart",
+       "passed": true
+      },
+      {
+       "scenario": "b1-recovery",
+       "passed": true
+      },
+      {
+       "scenario": "restart-with-active-work",
+       "passed": true
+      },
+      {
+       "scenario": "confirmed-failure-retry",
+       "passed": true
+      },
+      {
+       "scenario": "uncertain-work",
+       "passed": true
+      },
+      {
+       "scenario": "checkpoint-compatibility",
+       "passed": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "telemetry-fix",
+   "name": "Telemetry fix",
+   "date": "2026-09-27",
+   "buildMode": "Debug",
+   "client": {
+    "workflow": "combined",
+    "polling": "progress",
+    "finalView": "live"
+   },
+   "originalMeasurementFiles": "missing",
+   "passes": [
+    {
+     "pass": 1,
+     "matchedPairs": 40,
+     "productTests": 327,
+     "b1Tests": 12,
+     "recovery": [
+      {
+       "scenario": "controller-restart",
+       "passed": true
+      },
+      {
+       "scenario": "b1-recovery",
+       "passed": true
+      },
+      {
+       "scenario": "restart-with-active-work",
+       "passed": true
+      },
+      {
+       "scenario": "confirmed-failure-retry",
+       "passed": true
+      },
+      {
+       "scenario": "uncertain-work",
+       "passed": true
+      },
+      {
+       "scenario": "checkpoint-compatibility",
+       "passed": true
+      }
+     ]
+    },
+    {
+     "pass": 2,
+     "matchedPairs": 40,
+     "productTests": 327,
+     "b1Tests": 12,
+     "recovery": [
+      {
+       "scenario": "controller-restart",
+       "passed": true
+      },
+      {
+       "scenario": "b1-recovery",
+       "passed": true
+      },
+      {
+       "scenario": "restart-with-active-work",
+       "passed": true
+      },
+      {
+       "scenario": "confirmed-failure-retry",
+       "passed": true
+      },
+      {
+       "scenario": "uncertain-work",
+       "passed": true
+      },
+      {
+       "scenario": "checkpoint-compatibility",
+       "passed": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "step-5",
+   "name": "Step 5",
+   "date": "2026-09-28",
+   "buildMode": "Release",
+   "client": {
+    "workflow": "combined",
+    "polling": "progress",
+    "finalView": "live"
+   },
+   "originalMeasurementFiles": "available",
+   "passes": [
+    {
+     "pass": 1,
+     "matchedPairs": 40,
+     "productTests": 379,
+     "b1Tests": 12,
+     "recovery": [
+      {
+       "scenario": "controller-restart",
+       "passed": true
+      },
+      {
+       "scenario": "b1-recovery",
+       "passed": true
+      },
+      {
+       "scenario": "restart-with-active-work",
+       "passed": true
+      },
+      {
+       "scenario": "confirmed-failure-retry",
+       "passed": true
+      },
+      {
+       "scenario": "uncertain-work",
+       "passed": true
+      },
+      {
+       "scenario": "checkpoint-compatibility",
+       "passed": true
+      }
+     ]
+    },
+    {
+     "pass": 2,
+     "matchedPairs": 40,
+     "productTests": 379,
+     "b1Tests": 12,
+     "recovery": [
+      {
+       "scenario": "controller-restart",
+       "passed": true
+      },
+      {
+       "scenario": "b1-recovery",
+       "passed": true
+      },
+      {
+       "scenario": "restart-with-active-work",
+       "passed": true
+      },
+      {
+       "scenario": "confirmed-failure-retry",
+       "passed": true
+      },
+      {
+       "scenario": "uncertain-work",
+       "passed": true
+      },
+      {
+       "scenario": "checkpoint-compatibility",
+       "passed": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "governance-step-5",
+   "name": "Governance step 5",
+   "date": "2026-09-29",
+   "buildMode": "Release",
+   "client": {
+    "workflow": "combined",
+    "polling": "progress",
+    "finalView": "live"
+   },
+   "originalMeasurementFiles": "available",
+   "passes": [
+    {
+     "pass": 1,
+     "matchedPairs": 40,
+     "productTests": 397,
+     "b1Tests": 12,
+     "recovery": [
+      {
+       "scenario": "controller-restart",
+       "passed": true
+      },
+      {
+       "scenario": "b1-recovery",
+       "passed": true
+      },
+      {
+       "scenario": "restart-with-active-work",
+       "passed": true
+      },
+      {
+       "scenario": "confirmed-failure-retry",
+       "passed": true
+      },
+      {
+       "scenario": "uncertain-work",
+       "passed": true
+      },
+      {
+       "scenario": "checkpoint-compatibility",
+       "passed": true
+      }
+     ]
+    },
+    {
+     "pass": 2,
+     "matchedPairs": 40,
+     "productTests": 397,
+     "b1Tests": 12,
+     "recovery": [
+      {
+       "scenario": "controller-restart",
+       "passed": true
+      },
+      {
+       "scenario": "b1-recovery",
+       "passed": true
+      },
+      {
+       "scenario": "restart-with-active-work",
+       "passed": true
+      },
+      {
+       "scenario": "confirmed-failure-retry",
+       "passed": true
+      },
+      {
+       "scenario": "uncertain-work",
+       "passed": true
+      },
+      {
+       "scenario": "checkpoint-compatibility",
+       "passed": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

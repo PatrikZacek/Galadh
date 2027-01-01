@@ -1,0 +1,48 @@
+{
+ "schema": "galadh-optimization/1",
+ "note": "Diagnostic before/after counts from separate studies. They are not part of the four campaigns and cannot be added together.",
+ "rows": [
+  {
+   "study": "O3",
+   "measure": "Database commands for progress of an existing change",
+   "unit": "commands",
+   "before": 3,
+   "after": 1
+  },
+  {
+   "study": "O3",
+   "measure": "Database commands for a reverse lookup of 51 keys",
+   "unit": "commands",
+   "before": 51,
+   "after": 1
+  },
+  {
+   "study": "O4",
+   "measure": "Payload sent through the backend, one cold and three repeated runs",
+   "unit": "bytes",
+   "before": 109491190,
+   "after": 43910378
+  },
+  {
+   "study": "O5",
+   "measure": "Cache lookups in a repeated run",
+   "unit": "commands",
+   "before": 9,
+   "after": 5
+  },
+  {
+   "study": "O5",
+   "measure": "Stored files read while binding inputs in a repeated run",
+   "unit": "reads",
+   "before": 388,
+   "after": 11
+  },
+  {
+   "study": "O5",
+   "measure": "Bytes hashed while binding inputs in a repeated run",
+   "unit": "bytes",
+   "before": 21111896,
+   "after": 212078
+  }
+ ]
+}

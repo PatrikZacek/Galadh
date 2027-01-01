@@ -1,0 +1,2838 @@
+{
+ "schema": "galadh-reference/1",
+ "note": "Totals taken from the archived private summary, not calculated by the code in this repository.",
+ "totals": [
+  {
+   "campaign": "r6",
+   "pass": 1,
+   "track": "fixed-p1",
+   "scope": "all",
+   "pairs": 15,
+   "primaryMetric": "machineFeedback",
+   "iaeFasterPairs": 7,
+   "zeroValidatorPairs": 4,
+   "totals": {
+    "validatorRuns": {
+     "iae": 57,
+     "baseline": 57,
+     "delta": 0,
+     "deltaPercent": 0
+    },
+    "validatorTime": {
+     "iae": 299836,
+     "baseline": 291236,
+     "delta": 8600,
+     "deltaPercent": 2.9529316430661043
+    },
+    "payloadBytes": {
+     "iae": 2519285782,
+     "baseline": 1216144817,
+     "delta": 1303140965,
+     "deltaPercent": 107.15343656313918
+    },
+    "cacheLookups": {
+     "iae": 198,
+     "baseline": 113,
+     "delta": 85,
+     "deltaPercent": 75.22123893805309
+    },
+    "dispatches": {
+     "iae": 64,
+     "baseline": 57,
+     "delta": 7,
+     "deltaPercent": 12.280701754385966
+    },
+    "controllerCpu": {
+     "iae": 111453.125,
+     "baseline": 2859.375,
+     "delta": 108593.75,
+     "deltaPercent": 3797.814207650273
+    },
+    "nonValidatorTime": {
+     "iae": 209868.06710000001,
+     "baseline": 174337.22289999996,
+     "delta": 35530.84420000005,
+     "deltaPercent": 20.380526664911134
+    },
+    "machineFeedback": {
+     "iae": 392291.0670999999,
+     "baseline": 346301.2229,
+     "delta": 45989.844199999934,
+     "deltaPercent": 13.280300836038409
+    }
+   }
+  },
+  {
+   "campaign": "r6",
+   "pass": 1,
+   "track": "fixed-p1",
+   "scope": "source-history",
+   "pairs": 15,
+   "primaryMetric": "machineFeedback",
+   "iaeFasterPairs": 7,
+   "zeroValidatorPairs": 4,
+   "totals": {
+    "validatorRuns": {
+     "iae": 57,
+     "baseline": 57,
+     "delta": 0,
+     "deltaPercent": 0
+    },
+    "validatorTime": {
+     "iae": 299836,
+     "baseline": 291236,
+     "delta": 8600,
+     "deltaPercent": 2.9529316430661043
+    },
+    "payloadBytes": {
+     "iae": 2519285782,
+     "baseline": 1216144817,
+     "delta": 1303140965,
+     "deltaPercent": 107.15343656313918
+    },
+    "cacheLookups": {
+     "iae": 198,
+     "baseline": 113,
+     "delta": 85,
+     "deltaPercent": 75.22123893805309
+    },
+    "dispatches": {
+     "iae": 64,
+     "baseline": 57,
+     "delta": 7,
+     "deltaPercent": 12.280701754385966
+    },
+    "controllerCpu": {
+     "iae": 111453.125,
+     "baseline": 2859.375,
+     "delta": 108593.75,
+     "deltaPercent": 3797.814207650273
+    },
+    "nonValidatorTime": {
+     "iae": 209868.06710000001,
+     "baseline": 174337.22289999996,
+     "delta": 35530.84420000005,
+     "deltaPercent": 20.380526664911134
+    },
+    "machineFeedback": {
+     "iae": 392291.0670999999,
+     "baseline": 346301.2229,
+     "delta": 45989.844199999934,
+     "deltaPercent": 13.280300836038409
+    }
+   }
+  },
+  {
+   "campaign": "r6",
+   "pass": 1,
+   "track": "governance",
+   "scope": "all",
+   "pairs": 25,
+   "primaryMetric": "governanceNet",
+   "iaeFasterPairs": 9,
+   "zeroValidatorPairs": 10,
+   "totals": {
+    "validatorRuns": {
+     "iae": 61,
+     "baseline": 61,
+     "delta": 0,
+     "deltaPercent": 0
+    },
+    "validatorTime": {
+     "iae": 335505,
+     "baseline": 312992,
+     "delta": 22513,
+     "deltaPercent": 7.192835599631939
+    },
+    "payloadBytes": {
+     "iae": 2988094985,
+     "baseline": 2624756909,
+     "delta": 363338076,
+     "deltaPercent": 13.84273243568401
+    },
+    "cacheLookups": {
+     "iae": 295,
+     "baseline": 130,
+     "delta": 165,
+     "deltaPercent": 126.92307692307692
+    },
+    "dispatches": {
+     "iae": 69,
+     "baseline": 61,
+     "delta": 8,
+     "deltaPercent": 13.114754098360656
+    },
+    "controllerCpu": {
+     "iae": 180640.625,
+     "baseline": 92296.875,
+     "delta": 88343.75,
+     "deltaPercent": 95.71694599627561
+    },
+    "nonValidatorTime": {
+     "iae": 281641.7324,
+     "baseline": 289998.22490000003,
+     "delta": -8356.492500000051,
+     "deltaPercent": -2.881566776100653
+    },
+    "machineFeedback": {
+     "iae": 482578.7324,
+     "baseline": 472406.22489999986,
+     "delta": 10172.507500000123,
+     "deltaPercent": 2.1533390044031417
+    },
+    "governanceGross": {
+     "iae": 514577.977,
+     "baseline": 496283.00750000007,
+     "delta": 18294.96949999995,
+     "deltaPercent": 3.686398531386337
+    },
+    "syntheticHumanDelay": {
+     "iae": 315.0692,
+     "baseline": 324.4617,
+     "delta": -9.392499999999984,
+     "deltaPercent": -2.8947946706806946
+    },
+    "governanceNet": {
+     "iae": 514262.90780000004,
+     "baseline": 495958.5458000001,
+     "delta": 18304.361999999965,
+     "deltaPercent": 3.690704022545741
+    }
+   }
+  },
+  {
+   "campaign": "r6",
+   "pass": 1,
+   "track": "governance",
+   "scope": "source-history",
+   "pairs": 20,
+   "primaryMetric": "governanceNet",
+   "iaeFasterPairs": 6,
+   "zeroValidatorPairs": 8,
+   "totals": {
+    "validatorRuns": {
+     "iae": 52,
+     "baseline": 52,
+     "delta": 0,
+     "deltaPercent": 0
+    },
+    "validatorTime": {
+     "iae": 298922,
+     "baseline": 276366,
+     "delta": 22556,
+     "deltaPercent": 8.161640722809608
+    },
+    "payloadBytes": {
+     "iae": 2694166346,
+     "baseline": 2177056811,
+     "delta": 517109535,
+     "deltaPercent": 23.752689061084865
+    },
+    "cacheLookups": {
+     "iae": 241,
+     "baseline": 99,
+     "delta": 142,
+     "deltaPercent": 143.43434343434345
+    },
+    "dispatches": {
+     "iae": 59,
+     "baseline": 52,
+     "delta": 7,
+     "deltaPercent": 13.461538461538462
+    },
+    "controllerCpu": {
+     "iae": 156203.125,
+     "baseline": 68250,
+     "delta": 87953.125,
+     "deltaPercent": 128.86904761904762
+    },
+    "nonValidatorTime": {
+     "iae": 230826.67939999996,
+     "baseline": 219899.27540000004,
+     "delta": 10927.403999999922,
+     "deltaPercent": 4.969276947421865
+    },
+    "machineFeedback": {
+     "iae": 410488.6794,
+     "baseline": 382395.27539999987,
+     "delta": 28093.404000000155,
+     "deltaPercent": 7.346692233739915
+    },
+    "governanceGross": {
+     "iae": 437267.04319999996,
+     "baseline": 400914.35440000007,
+     "delta": 36352.68879999989,
+     "deltaPercent": 9.06744505429459
+    },
+    "syntheticHumanDelay": {
+     "iae": 214.3074,
+     "baseline": 216.44,
+     "delta": -2.1325999999999965,
+     "deltaPercent": -0.9853077065237463
+    },
+    "governanceNet": {
+     "iae": 437052.73579999997,
+     "baseline": 400697.91440000007,
+     "delta": 36354.8213999999,
+     "deltaPercent": 9.072875124502993
+    }
+   }
+  },
+  {
+   "campaign": "r6",
+   "pass": 1,
+   "track": "governance",
+   "scope": "temporal-history",
+   "pairs": 5,
+   "primaryMetric": "governanceNet",
+   "iaeFasterPairs": 3,
+   "zeroValidatorPairs": 2,
+   "totals": {
+    "validatorRuns": {
+     "iae": 9,
+     "baseline": 9,
+     "delta": 0,
+     "deltaPercent": 0
+    },
+    "validatorTime": {
+     "iae": 36583,
+     "baseline": 36626,
+     "delta": -43,
+     "deltaPercent": -0.11740293780374597
+    },
+    "payloadBytes": {
+     "iae": 293928639,
+     "baseline": 447700098,
+     "delta": -153771459,
+     "deltaPercent": -34.34697907973207
+    },
+    "cacheLookups": {
+     "iae": 54,
+     "baseline": 31,
+     "delta": 23,
+     "deltaPercent": 74.19354838709677
+    },
+    "dispatches": {
+     "iae": 10,
+     "baseline": 9,
+     "delta": 1,
+     "deltaPercent": 11.11111111111111
+    },
+    "controllerCpu": {
+     "iae": 24437.5,
+     "baseline": 24046.875,
+     "delta": 390.625,
+     "deltaPercent": 1.6244314489928524
+    },
+    "nonValidatorTime": {
+     "iae": 50815.053,
+     "baseline": 70098.9495,
+     "delta": -19283.896500000003,
+     "deltaPercent": -27.50953707230663
+    },
+    "machineFeedback": {
+     "iae": 72090.053,
+     "baseline": 90010.9495,
+     "delta": -17920.896500000003,
+     "deltaPercent": -19.909684987824736
+    },
+    "governanceGross": {
+     "iae": 77310.9338,
+     "baseline": 95368.6531,
+     "delta": -18057.719299999997,
+     "deltaPercent": -18.934648559066204
+    },
+    "syntheticHumanDelay": {
+     "iae": 100.7618,
+     "baseline": 108.0217,
+     "delta": -7.259900000000002,
+     "deltaPercent": -6.720779250835714
+    },
+    "governanceNet": {
+     "iae": 77210.17199999999,
+     "baseline": 95260.63140000001,
+     "delta": -18050.45940000002,
+     "deltaPercent": -18.948498592462638
+    }
+   }
+  },
+  {
+   "campaign": "r6",
+   "pass": 2,
+   "track": "fixed-p1",
+   "scope": "all",
+   "pairs": 15,
+   "primaryMetric": "machineFeedback",
+   "iaeFasterPairs": 7,
+   "zeroValidatorPairs": 4,
+   "totals": {
+    "validatorRuns": {
+     "iae": 57,
+     "baseline": 57,
+     "delta": 0,
+     "deltaPercent": 0
+    },
+    "validatorTime": {
+     "iae": 287324,
+     "baseline": 278355,
+     "delta": 8969,
+     "deltaPercent": 3.22214438397011
+    },
+    "payloadBytes": {
+     "iae": 2519285784,
+     "baseline": 1216144814,
+     "delta": 1303140970,
+     "deltaPercent": 107.15343723860175
+    },
+    "cacheLookups": {
+     "iae": 198,
+     "baseline": 113,
+     "delta": 85,
+     "deltaPercent": 75.22123893805309
+    },
+    "dispatches": {
+     "iae": 64,
+     "baseline": 57,
+     "delta": 7,
+     "deltaPercent": 12.280701754385966
+    },
+    "controllerCpu": {
+     "iae": 103968.75,
+     "baseline": 3062.5,
+     "delta": 100906.25,
+     "deltaPercent": 3294.8979591836733
+    },
+    "nonValidatorTime": {
+     "iae": 200651.16550000003,
+     "baseline": 180401.6756,
+     "delta": 20249.489900000044,
+     "deltaPercent": 11.224668414332648
+    },
+    "machineFeedback": {
+     "iae": 376439.16549999994,
+     "baseline": 344482.6756,
+     "delta": 31956.489899999928,
+     "deltaPercent": 9.276660965414287
+    }
+   }
+  },
+  {
+   "campaign": "r6",
+   "pass": 2,
+   "track": "fixed-p1",
+   "scope": "source-history",
+   "pairs": 15,
+   "primaryMetric": "machineFeedback",
+   "iaeFasterPairs": 7,
+   "zeroValidatorPairs": 4,
+   "totals": {
+    "validatorRuns": {
+     "iae": 57,
+     "baseline": 57,
+     "delta": 0,
+     "deltaPercent": 0
+    },
+    "validatorTime": {
+     "iae": 287324,
+     "baseline": 278355,
+     "delta": 8969,
+     "deltaPercent": 3.22214438397011
+    },
+    "payloadBytes": {
+     "iae": 2519285784,
+     "baseline": 1216144814,
+     "delta": 1303140970,
+     "deltaPercent": 107.15343723860175
+    },
+    "cacheLookups": {
+     "iae": 198,
+     "baseline": 113,
+     "delta": 85,
+     "deltaPercent": 75.22123893805309
+    },
+    "dispatches": {
+     "iae": 64,
+     "baseline": 57,
+     "delta": 7,
+     "deltaPercent": 12.280701754385966
+    },
+    "controllerCpu": {
+     "iae": 103968.75,
+     "baseline": 3062.5,
+     "delta": 100906.25,
+     "deltaPercent": 3294.8979591836733
+    },
+    "nonValidatorTime": {
+     "iae": 200651.16550000003,
+     "baseline": 180401.6756,
+     "delta": 20249.489900000044,
+     "deltaPercent": 11.224668414332648
+    },
+    "machineFeedback": {
+     "iae": 376439.16549999994,
+     "baseline": 344482.6756,
+     "delta": 31956.489899999928,
+     "deltaPercent": 9.276660965414287
+    }
+   }
+  },
+  {
+   "campaign": "r6",
+   "pass": 2,
+   "track": "governance",
+   "scope": "all",
+   "pairs": 25,
+   "primaryMetric": "governanceNet",
+   "iaeFasterPairs": 9,
+   "zeroValidatorPairs": 10,
+   "totals": {
+    "validatorRuns": {
+     "iae": 61,
+     "baseline": 61,
+     "delta": 0,
+     "deltaPercent": 0
+    },
+    "validatorTime": {
+     "iae": 326965,
+     "baseline": 308627,
+     "delta": 18338,
+     "deltaPercent": 5.941800296150369
+    },
+    "payloadBytes": {
+     "iae": 2988094989,
+     "baseline": 2624756916,
+     "delta": 363338073,
+     "deltaPercent": 13.842732284470339
+    },
+    "cacheLookups": {
+     "iae": 295,
+     "baseline": 130,
+     "delta": 165,
+     "deltaPercent": 126.92307692307692
+    },
+    "dispatches": {
+     "iae": 69,
+     "baseline": 61,
+     "delta": 8,
+     "deltaPercent": 13.114754098360656
+    },
+    "controllerCpu": {
+     "iae": 171109.375,
+     "baseline": 90421.875,
+     "delta": 80687.5,
+     "deltaPercent": 89.23449110074304
+    },
+    "nonValidatorTime": {
+     "iae": 273607.9545,
+     "baseline": 285226.254,
+     "delta": -11618.299500000023,
+     "deltaPercent": -4.07336258043063
+    },
+    "machineFeedback": {
+     "iae": 472310.9545,
+     "baseline": 465308.25399999996,
+     "delta": 7002.700500000035,
+     "deltaPercent": 1.5049594413599283
+    },
+    "governanceGross": {
+     "iae": 502992.7354,
+     "baseline": 488807.3658,
+     "delta": 14185.369599999976,
+     "deltaPercent": 2.902036792506938
+    },
+    "syntheticHumanDelay": {
+     "iae": 328.1608,
+     "baseline": 303.5788,
+     "delta": 24.581999999999994,
+     "deltaPercent": 8.097403375993315
+    },
+    "governanceNet": {
+     "iae": 502664.57460000005,
+     "baseline": 488503.78700000007,
+     "delta": 14160.787599999981,
+     "deltaPercent": 2.8988081519212416
+    }
+   }
+  },
+  {
+   "campaign": "r6",
+   "pass": 2,
+   "track": "governance",
+   "scope": "source-history",
+   "pairs": 20,
+   "primaryMetric": "governanceNet",
+   "iaeFasterPairs": 6,
+   "zeroValidatorPairs": 8,
+   "totals": {
+    "validatorRuns": {
+     "iae": 52,
+     "baseline": 52,
+     "delta": 0,
+     "deltaPercent": 0
+    },
+    "validatorTime": {
+     "iae": 289470,
+     "baseline": 273638,
+     "delta": 15832,
+     "deltaPercent": 5.785746131750707
+    },
+    "payloadBytes": {
+     "iae": 2694166350,
+     "baseline": 2177056791,
+     "delta": 517109559,
+     "deltaPercent": 23.752690381699832
+    },
+    "cacheLookups": {
+     "iae": 241,
+     "baseline": 99,
+     "delta": 142,
+     "deltaPercent": 143.43434343434345
+    },
+    "dispatches": {
+     "iae": 59,
+     "baseline": 52,
+     "delta": 7,
+     "deltaPercent": 13.461538461538462
+    },
+    "controllerCpu": {
+     "iae": 148296.875,
+     "baseline": 67937.5,
+     "delta": 80359.375,
+     "deltaPercent": 118.28426862925483
+    },
+    "nonValidatorTime": {
+     "iae": 219433.3569,
+     "baseline": 218099.45799999998,
+     "delta": 1333.8989000000292,
+     "deltaPercent": 0.6116011989355926
+    },
+    "machineFeedback": {
+     "iae": 395547.3569,
+     "baseline": 379092.4579999999,
+     "delta": 16454.898900000087,
+     "deltaPercent": 4.3406030778908535
+    },
+    "governanceGross": {
+     "iae": 421607.1313,
+     "baseline": 397344.9727,
+     "delta": 24262.158600000024,
+     "deltaPercent": 6.106069100393081
+    },
+    "syntheticHumanDelay": {
+     "iae": 222.9916,
+     "baseline": 202.9929,
+     "delta": 19.998700000000014,
+     "deltaPercent": 9.851920929254183
+    },
+    "governanceNet": {
+     "iae": 421384.13970000006,
+     "baseline": 397141.97980000003,
+     "delta": 24242.159900000028,
+     "deltaPercent": 6.104154466925994
+    }
+   }
+  },
+  {
+   "campaign": "r6",
+   "pass": 2,
+   "track": "governance",
+   "scope": "temporal-history",
+   "pairs": 5,
+   "primaryMetric": "governanceNet",
+   "iaeFasterPairs": 3,
+   "zeroValidatorPairs": 2,
+   "totals": {
+    "validatorRuns": {
+     "iae": 9,
+     "baseline": 9,
+     "delta": 0,
+     "deltaPercent": 0
+    },
+    "validatorTime": {
+     "iae": 37495,
+     "baseline": 34989,
+     "delta": 2506,
+     "deltaPercent": 7.162250993169282
+    },
+    "payloadBytes": {
+     "iae": 293928639,
+     "baseline": 447700125,
+     "delta": -153771486,
+     "deltaPercent": -34.34698303914925
+    },
+    "cacheLookups": {
+     "iae": 54,
+     "baseline": 31,
+     "delta": 23,
+     "deltaPercent": 74.19354838709677
+    },
+    "dispatches": {
+     "iae": 10,
+     "baseline": 9,
+     "delta": 1,
+     "deltaPercent": 11.11111111111111
+    },
+    "controllerCpu": {
+     "iae": 22812.5,
+     "baseline": 22484.375,
+     "delta": 328.125,
+     "deltaPercent": 1.459346768589298
+    },
+    "nonValidatorTime": {
+     "iae": 54174.5976,
+     "baseline": 67126.796,
+     "delta": -12952.198400000001,
+     "deltaPercent": -19.295123813149075
+    },
+    "machineFeedback": {
+     "iae": 76763.59760000001,
+     "baseline": 86215.796,
+     "delta": -9452.198399999994,
+     "deltaPercent": -10.963418350855328
+    },
+    "governanceGross": {
+     "iae": 81385.6041,
+     "baseline": 91462.3931,
+     "delta": -10076.789000000004,
+     "deltaPercent": -11.017412357648013
+    },
+    "syntheticHumanDelay": {
+     "iae": 105.1692,
+     "baseline": 100.5859,
+     "delta": 4.583300000000008,
+     "deltaPercent": 4.556602863820882
+    },
+    "governanceNet": {
+     "iae": 81280.4349,
+     "baseline": 91361.8072,
+     "delta": -10081.372300000003,
+     "deltaPercent": -11.034558760348167
+    }
+   }
+  },
+  {
+   "campaign": "telemetry-fix",
+   "pass": 1,
+   "track": "fixed-p1",
+   "scope": "all",
+   "pairs": 15,
+   "primaryMetric": "machineFeedback",
+   "iaeFasterPairs": 8,
+   "zeroValidatorPairs": 4,
+   "totals": {
+    "validatorRuns": {
+     "iae": 57,
+     "baseline": 57,
+     "delta": 0,
+     "deltaPercent": 0
+    },
+    "validatorTime": {
+     "iae": 278059,
+     "baseline": 275701,
+     "delta": 2358,
+     "deltaPercent": 0.855274373324725
+    },
+    "payloadBytes": {
+     "iae": 1435041293,
+     "baseline": 1216144838,
+     "delta": 218896455,
+     "deltaPercent": 17.999209317862515
+    },
+    "cacheLookups": {
+     "iae": 168,
+     "baseline": 113,
+     "delta": 55,
+     "deltaPercent": 48.67256637168141
+    },
+    "dispatches": {
+     "iae": 64,
+     "baseline": 57,
+     "delta": 7,
+     "deltaPercent": 12.280701754385966
+    },
+    "controllerCpu": {
+     "iae": 42781.25,
+     "baseline": 3031.25,
+     "delta": 39750,
+     "deltaPercent": 1311.340206185567
+    },
+    "nonValidatorTime": {
+     "iae": 123941.83950000002,
+     "baseline": 145265.0638,
+     "delta": -21323.224299999987,
+     "deltaPercent": -14.678838629333248
+    },
+    "machineFeedback": {
+     "iae": 294986.8395,
+     "baseline": 308674.0638,
+     "delta": -13687.224300000002,
+     "deltaPercent": -4.4341996640405785
+    }
+   }
+  },
+  {
+   "campaign": "telemetry-fix",
+   "pass": 1,
+   "track": "fixed-p1",
+   "scope": "source-history",
+   "pairs": 15,
+   "primaryMetric": "machineFeedback",
+   "iaeFasterPairs": 8,
+   "zeroValidatorPairs": 4,
+   "totals": {
+    "validatorRuns": {
+     "iae": 57,
+     "baseline": 57,
+     "delta": 0,
+     "deltaPercent": 0
+    },
+    "validatorTime": {
+     "iae": 278059,
+     "baseline": 275701,
+     "delta": 2358,
+     "deltaPercent": 0.855274373324725
+    },
+    "payloadBytes": {
+     "iae": 1435041293,
+     "baseline": 1216144838,
+     "delta": 218896455,
+     "deltaPercent": 17.999209317862515
+    },
+    "cacheLookups": {
+     "iae": 168,
+     "baseline": 113,
+     "delta": 55,
+     "deltaPercent": 48.67256637168141
+    },
+    "dispatches": {
+     "iae": 64,
+     "baseline": 57,
+     "delta": 7,
+     "deltaPercent": 12.280701754385966
+    },
+    "controllerCpu": {
+     "iae": 42781.25,
+     "baseline": 3031.25,
+     "delta": 39750,
+     "deltaPercent": 1311.340206185567
+    },
+    "nonValidatorTime": {
+     "iae": 123941.83950000002,
+     "baseline": 145265.0638,
+     "delta": -21323.224299999987,
+     "deltaPercent": -14.678838629333248
+    },
+    "machineFeedback": {
+     "iae": 294986.8395,
+     "baseline": 308674.0638,
+     "delta": -13687.224300000002,
+     "deltaPercent": -4.4341996640405785
+    }
+   }
+  },
+  {
+   "campaign": "telemetry-fix",
+   "pass": 1,
+   "track": "governance",
+   "scope": "all",
+   "pairs": 25,
+   "primaryMetric": "governanceNet",
+   "iaeFasterPairs": 12,
+   "zeroValidatorPairs": 10,
+   "totals": {
+    "validatorRuns": {
+     "iae": 61,
+     "baseline": 61,
+     "delta": 0,
+     "deltaPercent": 0
+    },
+    "validatorTime": {
+     "iae": 317185,
+     "baseline": 306974,
+     "delta": 10211,
+     "deltaPercent": 3.3263403415272954
+    },
+    "payloadBytes": {
+     "iae": 1854894582,
+     "baseline": 1429127378,
+     "delta": 425767204,
+     "deltaPercent": 29.79211024533322
+    },
+    "cacheLookups": {
+     "iae": 228,
+     "baseline": 130,
+     "delta": 98,
+     "deltaPercent": 75.38461538461539
+    },
+    "dispatches": {
+     "iae": 69,
+     "baseline": 61,
+     "delta": 8,
+     "deltaPercent": 13.114754098360656
+    },
+    "controllerCpu": {
+     "iae": 94765.625,
+     "baseline": 70359.375,
+     "delta": 24406.25,
+     "deltaPercent": 34.68798578725294
+    },
+    "nonValidatorTime": {
+     "iae": 185069.8734,
+     "baseline": 225873.1924,
+     "delta": -40803.31899999999,
+     "deltaPercent": -18.064701953537355
+    },
+    "machineFeedback": {
+     "iae": 372044.8734,
+     "baseline": 405622.19240000006,
+     "delta": -33577.319000000076,
+     "deltaPercent": -8.277978776587293
+    },
+    "governanceGross": {
+     "iae": 400039.9573,
+     "baseline": 428388.95959999994,
+     "delta": -28349.002299999935,
+     "deltaPercent": -6.617584712376873
+    },
+    "syntheticHumanDelay": {
+     "iae": 317.2054,
+     "baseline": 317.3729,
+     "delta": -0.1675000000000182,
+     "deltaPercent": -0.052777032947683364
+    },
+    "governanceNet": {
+     "iae": 399722.7518999999,
+     "baseline": 428071.5866999999,
+     "delta": -28348.83480000001,
+     "deltaPercent": -6.622451870384795
+    }
+   }
+  },
+  {
+   "campaign": "telemetry-fix",
+   "pass": 1,
+   "track": "governance",
+   "scope": "source-history",
+   "pairs": 20,
+   "primaryMetric": "governanceNet",
+   "iaeFasterPairs": 9,
+   "zeroValidatorPairs": 8,
+   "totals": {
+    "validatorRuns": {
+     "iae": 52,
+     "baseline": 52,
+     "delta": 0,
+     "deltaPercent": 0
+    },
+    "validatorTime": {
+     "iae": 282045,
+     "baseline": 271407,
+     "delta": 10638,
+     "deltaPercent": 3.9195746609335793
+    },
+    "payloadBytes": {
+     "iae": 1627441067,
+     "baseline": 1252964552,
+     "delta": 374476515,
+     "deltaPercent": 29.88723937977776
+    },
+    "cacheLookups": {
+     "iae": 190,
+     "baseline": 99,
+     "delta": 91,
+     "deltaPercent": 91.91919191919192
+    },
+    "dispatches": {
+     "iae": 59,
+     "baseline": 52,
+     "delta": 7,
+     "deltaPercent": 13.461538461538462
+    },
+    "controllerCpu": {
+     "iae": 76250,
+     "baseline": 52656.25,
+     "delta": 23593.75,
+     "deltaPercent": 44.80712166172107
+    },
+    "nonValidatorTime": {
+     "iae": 141397.8488,
+     "baseline": 170699.36879999997,
+     "delta": -29301.51999999996,
+     "deltaPercent": -17.165570210356847
+    },
+    "machineFeedback": {
+     "iae": 308140.84880000004,
+     "baseline": 331234.36880000005,
+     "delta": -23093.52000000002,
+     "deltaPercent": -6.971957675667385
+    },
+    "governanceGross": {
+     "iae": 331618.9484,
+     "baseline": 349377.56649999996,
+     "delta": -17758.618099999963,
+     "deltaPercent": -5.082930274517201
+    },
+    "syntheticHumanDelay": {
+     "iae": 203.7117,
+     "baseline": 211.3693,
+     "delta": -7.657600000000002,
+     "deltaPercent": -3.6228534607438267
+    },
+    "governanceNet": {
+     "iae": 331415.23669999995,
+     "baseline": 349166.19719999994,
+     "delta": -17750.960499999986,
+     "deltaPercent": -5.083814138466663
+    }
+   }
+  },
+  {
+   "campaign": "telemetry-fix",
+   "pass": 1,
+   "track": "governance",
+   "scope": "temporal-history",
+   "pairs": 5,
+   "primaryMetric": "governanceNet",
+   "iaeFasterPairs": 3,
+   "zeroValidatorPairs": 2,
+   "totals": {
+    "validatorRuns": {
+     "iae": 9,
+     "baseline": 9,
+     "delta": 0,
+     "deltaPercent": 0
+    },
+    "validatorTime": {
+     "iae": 35140,
+     "baseline": 35567,
+     "delta": -427,
+     "deltaPercent": -1.2005510726234994
+    },
+    "payloadBytes": {
+     "iae": 227453515,
+     "baseline": 176162826,
+     "delta": 51290689,
+     "deltaPercent": 29.115500792431657
+    },
+    "cacheLookups": {
+     "iae": 38,
+     "baseline": 31,
+     "delta": 7,
+     "deltaPercent": 22.580645161290324
+    },
+    "dispatches": {
+     "iae": 10,
+     "baseline": 9,
+     "delta": 1,
+     "deltaPercent": 11.11111111111111
+    },
+    "controllerCpu": {
+     "iae": 18515.625,
+     "baseline": 17703.125,
+     "delta": 812.5,
+     "deltaPercent": 4.589585172109444
+    },
+    "nonValidatorTime": {
+     "iae": 43672.024600000004,
+     "baseline": 55173.8236,
+     "delta": -11501.798999999999,
+     "deltaPercent": -20.846478002659214
+    },
+    "machineFeedback": {
+     "iae": 63904.024600000004,
+     "baseline": 74387.8236,
+     "delta": -10483.798999999999,
+     "deltaPercent": -14.093434237804477
+    },
+    "governanceGross": {
+     "iae": 68421.0089,
+     "baseline": 79011.3931,
+     "delta": -10590.3842,
+     "deltaPercent": -13.403616598173864
+    },
+    "syntheticHumanDelay": {
+     "iae": 113.4937,
+     "baseline": 106.0036,
+     "delta": 7.490099999999998,
+     "deltaPercent": 7.065892101777673
+    },
+    "governanceNet": {
+     "iae": 68307.5152,
+     "baseline": 78905.38949999999,
+     "delta": -10597.874299999996,
+     "deltaPercent": -13.431115880874016
+    }
+   }
+  },
+  {
+   "campaign": "telemetry-fix",
+   "pass": 2,
+   "track": "fixed-p1",
+   "scope": "all",
+   "pairs": 15,
+   "primaryMetric": "machineFeedback",
+   "iaeFasterPairs": 9,
+   "zeroValidatorPairs": 4,
+   "totals": {
+    "validatorRuns": {
+     "iae": 57,
+     "baseline": 57,
+     "delta": 0,
+     "deltaPercent": 0
+    },
+    "validatorTime": {
+     "iae": 278203,
+     "baseline": 271442,
+     "delta": 6761,
+     "deltaPercent": 2.4907715091990186
+    },
+    "payloadBytes": {
+     "iae": 1435041191,
+     "baseline": 1216144838,
+     "delta": 218896353,
+     "deltaPercent": 17.99920093070362
+    },
+    "cacheLookups": {
+     "iae": 168,
+     "baseline": 113,
+     "delta": 55,
+     "deltaPercent": 48.67256637168141
+    },
+    "dispatches": {
+     "iae": 64,
+     "baseline": 57,
+     "delta": 7,
+     "deltaPercent": 12.280701754385966
+    },
+    "controllerCpu": {
+     "iae": 42750,
+     "baseline": 2968.75,
+     "delta": 39781.25,
+     "deltaPercent": 1340
+    },
+    "nonValidatorTime": {
+     "iae": 144879.20560000002,
+     "baseline": 160717.33580000003,
+     "delta": -15838.130200000014,
+     "deltaPercent": -9.854649544283953
+    },
+    "machineFeedback": {
+     "iae": 316584.2056,
+     "baseline": 321089.33579999994,
+     "delta": -4505.130199999956,
+     "deltaPercent": -1.4030768691757831
+    }
+   }
+  },
+  {
+   "campaign": "telemetry-fix",
+   "pass": 2,
+   "track": "fixed-p1",
+   "scope": "source-history",
+   "pairs": 15,
+   "primaryMetric": "machineFeedback",
+   "iaeFasterPairs": 9,
+   "zeroValidatorPairs": 4,
+   "totals": {
+    "validatorRuns": {
+     "iae": 57,
+     "baseline": 57,
+     "delta": 0,
+     "deltaPercent": 0
+    },
+    "validatorTime": {
+     "iae": 278203,
+     "baseline": 271442,
+     "delta": 6761,
+     "deltaPercent": 2.4907715091990186
+    },
+    "payloadBytes": {
+     "iae": 1435041191,
+     "baseline": 1216144838,
+     "delta": 218896353,
+     "deltaPercent": 17.99920093070362
+    },
+    "cacheLookups": {
+     "iae": 168,
+     "baseline": 113,
+     "delta": 55,
+     "deltaPercent": 48.67256637168141
+    },
+    "dispatches": {
+     "iae": 64,
+     "baseline": 57,
+     "delta": 7,
+     "deltaPercent": 12.280701754385966
+    },
+    "controllerCpu": {
+     "iae": 42750,
+     "baseline": 2968.75,
+     "delta": 39781.25,
+     "deltaPercent": 1340
+    },
+    "nonValidatorTime": {
+     "iae": 144879.20560000002,
+     "baseline": 160717.33580000003,
+     "delta": -15838.130200000014,
+     "deltaPercent": -9.854649544283953
+    },
+    "machineFeedback": {
+     "iae": 316584.2056,
+     "baseline": 321089.33579999994,
+     "delta": -4505.130199999956,
+     "deltaPercent": -1.4030768691757831
+    }
+   }
+  },
+  {
+   "campaign": "telemetry-fix",
+   "pass": 2,
+   "track": "governance",
+   "scope": "all",
+   "pairs": 25,
+   "primaryMetric": "governanceNet",
+   "iaeFasterPairs": 10,
+   "zeroValidatorPairs": 10,
+   "totals": {
+    "validatorRuns": {
+     "iae": 61,
+     "baseline": 61,
+     "delta": 0,
+     "deltaPercent": 0
+    },
+    "validatorTime": {
+     "iae": 314248,
+     "baseline": 304664,
+     "delta": 9584,
+     "deltaPercent": 3.1457605755849065
+    },
+    "payloadBytes": {
+     "iae": 1855196185,
+     "baseline": 1429127389,
+     "delta": 426068796,
+     "deltaPercent": 29.81321324323174
+    },
+    "cacheLookups": {
+     "iae": 228,
+     "baseline": 130,
+     "delta": 98,
+     "deltaPercent": 75.38461538461539
+    },
+    "dispatches": {
+     "iae": 69,
+     "baseline": 61,
+     "delta": 8,
+     "deltaPercent": 13.114754098360656
+    },
+    "controllerCpu": {
+     "iae": 95250,
+     "baseline": 70625,
+     "delta": 24625,
+     "deltaPercent": 34.86725663716814
+    },
+    "nonValidatorTime": {
+     "iae": 214043.74750000006,
+     "baseline": 222294.4952,
+     "delta": -8250.747699999949,
+     "deltaPercent": -3.7116293377290743
+    },
+    "machineFeedback": {
+     "iae": 405448.7475,
+     "baseline": 399982.4952,
+     "delta": 5466.252299999993,
+     "deltaPercent": 1.366622881150523
+    },
+    "governanceGross": {
+     "iae": 431883.0482,
+     "baseline": 422744.83269999997,
+     "delta": 9138.21550000005,
+     "deltaPercent": 2.161638603986194
+    },
+    "syntheticHumanDelay": {
+     "iae": 320.3804,
+     "baseline": 303.5762,
+     "delta": 16.804200000000037,
+     "deltaPercent": 5.535414172784309
+    },
+    "governanceNet": {
+     "iae": 431562.6678,
+     "baseline": 422441.2565,
+     "delta": 9121.411299999978,
+     "deltaPercent": 2.1592141296928413
+    }
+   }
+  },
+  {
+   "campaign": "telemetry-fix",
+   "pass": 2,
+   "track": "governance",
+   "scope": "source-history",
+   "pairs": 20,
+   "primaryMetric": "governanceNet",
+   "iaeFasterPairs": 7,
+   "zeroValidatorPairs": 8,
+   "totals": {
+    "validatorRuns": {
+     "iae": 52,
+     "baseline": 52,
+     "delta": 0,
+     "deltaPercent": 0
+    },
+    "validatorTime": {
+     "iae": 279868,
+     "baseline": 270288,
+     "delta": 9580,
+     "deltaPercent": 3.5443674894926893
+    },
+    "payloadBytes": {
+     "iae": 1627442062,
+     "baseline": 1252964554,
+     "delta": 374477508,
+     "deltaPercent": 29.887318584113753
+    },
+    "cacheLookups": {
+     "iae": 190,
+     "baseline": 99,
+     "delta": 91,
+     "deltaPercent": 91.91919191919192
+    },
+    "dispatches": {
+     "iae": 59,
+     "baseline": 52,
+     "delta": 7,
+     "deltaPercent": 13.461538461538462
+    },
+    "controllerCpu": {
+     "iae": 76906.25,
+     "baseline": 53187.5,
+     "delta": 23718.75,
+     "deltaPercent": 44.5945945945946
+    },
+    "nonValidatorTime": {
+     "iae": 169775.37620000003,
+     "baseline": 167952.3828,
+     "delta": 1822.9934000000358,
+     "deltaPercent": 1.0854227666248006
+    },
+    "machineFeedback": {
+     "iae": 341276.3762,
+     "baseline": 327023.38279999996,
+     "delta": 14252.993400000036,
+     "deltaPercent": 4.358401921588843
+    },
+    "governanceGross": {
+     "iae": 363482.71390000003,
+     "baseline": 345158.42689999996,
+     "delta": 18324.28700000007,
+     "deltaPercent": 5.308949621939557
+    },
+    "syntheticHumanDelay": {
+     "iae": 199.3702,
+     "baseline": 203.3886,
+     "delta": -4.0183999999999855,
+     "deltaPercent": -1.9757252864713095
+    },
+    "governanceNet": {
+     "iae": 363283.3437,
+     "baseline": 344955.0383,
+     "delta": 18328.305400000012,
+     "deltaPercent": 5.313244731929463
+    }
+   }
+  },
+  {
+   "campaign": "telemetry-fix",
+   "pass": 2,
+   "track": "governance",
+   "scope": "temporal-history",
+   "pairs": 5,
+   "primaryMetric": "governanceNet",
+   "iaeFasterPairs": 3,
+   "zeroValidatorPairs": 2,
+   "totals": {
+    "validatorRuns": {
+     "iae": 9,
+     "baseline": 9,
+     "delta": 0,
+     "deltaPercent": 0
+    },
+    "validatorTime": {
+     "iae": 34380,
+     "baseline": 34376,
+     "delta": 4,
+     "deltaPercent": 0.011636025133814289
+    },
+    "payloadBytes": {
+     "iae": 227754123,
+     "baseline": 176162835,
+     "delta": 51591288,
+     "deltaPercent": 29.286136318139974
+    },
+    "cacheLookups": {
+     "iae": 38,
+     "baseline": 31,
+     "delta": 7,
+     "deltaPercent": 22.580645161290324
+    },
+    "dispatches": {
+     "iae": 10,
+     "baseline": 9,
+     "delta": 1,
+     "deltaPercent": 11.11111111111111
+    },
+    "controllerCpu": {
+     "iae": 18343.75,
+     "baseline": 17437.5,
+     "delta": 906.25,
+     "deltaPercent": 5.197132616487456
+    },
+    "nonValidatorTime": {
+     "iae": 44268.3713,
+     "baseline": 54342.1124,
+     "delta": -10073.7411,
+     "deltaPercent": -18.537632519416007
+    },
+    "machineFeedback": {
+     "iae": 64172.371300000006,
+     "baseline": 72959.1124,
+     "delta": -8786.741099999992,
+     "deltaPercent": -12.043377188892435
+    },
+    "governanceGross": {
+     "iae": 68400.3343,
+     "baseline": 77586.4058,
+     "delta": -9186.071499999991,
+     "deltaPercent": -11.839795135863854
+    },
+    "syntheticHumanDelay": {
+     "iae": 121.0102,
+     "baseline": 100.1876,
+     "delta": 20.822599999999994,
+     "deltaPercent": 20.783609947738036
+    },
+    "governanceNet": {
+     "iae": 68279.3241,
+     "baseline": 77486.21819999999,
+     "delta": -9206.89409999999,
+     "deltaPercent": -11.881976322855296
+    }
+   }
+  },
+  {
+   "campaign": "step-5",
+   "pass": 1,
+   "track": "fixed-p1",
+   "scope": "all",
+   "pairs": 15,
+   "primaryMetric": "machineFeedback",
+   "iaeFasterPairs": 13,
+   "zeroValidatorPairs": 4,
+   "totals": {
+    "validatorRuns": {
+     "iae": 57,
+     "baseline": 57,
+     "delta": 0,
+     "deltaPercent": 0
+    },
+    "validatorTime": {
+     "iae": 284466,
+     "baseline": 279322,
+     "delta": 5144,
+     "deltaPercent": 1.8416021652429813
+    },
+    "payloadBytes": {
+     "iae": 895947847,
+     "baseline": 1216144836,
+     "delta": -320196989,
+     "deltaPercent": -26.32885323537237
+    },
+    "cacheLookups": {
+     "iae": 158,
+     "baseline": 113,
+     "delta": 45,
+     "deltaPercent": 39.823008849557525
+    },
+    "dispatches": {
+     "iae": 64,
+     "baseline": 57,
+     "delta": 7,
+     "deltaPercent": 12.280701754385966
+    },
+    "controllerCpu": {
+     "iae": 43203.125,
+     "baseline": 2953.125,
+     "delta": 40250,
+     "deltaPercent": 1362.962962962963
+    },
+    "nonValidatorTime": {
+     "iae": 97507.29529999998,
+     "baseline": 183958.30440000002,
+     "delta": -86451.00910000004,
+     "deltaPercent": -46.99489342542561
+    },
+    "machineFeedback": {
+     "iae": 259632.2953,
+     "baseline": 348121.3044,
+     "delta": -88489.00910000002,
+     "deltaPercent": -25.41901572284239
+    }
+   }
+  },
+  {
+   "campaign": "step-5",
+   "pass": 1,
+   "track": "fixed-p1",
+   "scope": "source-history",
+   "pairs": 15,
+   "primaryMetric": "machineFeedback",
+   "iaeFasterPairs": 13,
+   "zeroValidatorPairs": 4,
+   "totals": {
+    "validatorRuns": {
+     "iae": 57,
+     "baseline": 57,
+     "delta": 0,
+     "deltaPercent": 0
+    },
+    "validatorTime": {
+     "iae": 284466,
+     "baseline": 279322,
+     "delta": 5144,
+     "deltaPercent": 1.8416021652429813
+    },
+    "payloadBytes": {
+     "iae": 895947847,
+     "baseline": 1216144836,
+     "delta": -320196989,
+     "deltaPercent": -26.32885323537237
+    },
+    "cacheLookups": {
+     "iae": 158,
+     "baseline": 113,
+     "delta": 45,
+     "deltaPercent": 39.823008849557525
+    },
+    "dispatches": {
+     "iae": 64,
+     "baseline": 57,
+     "delta": 7,
+     "deltaPercent": 12.280701754385966
+    },
+    "controllerCpu": {
+     "iae": 43203.125,
+     "baseline": 2953.125,
+     "delta": 40250,
+     "deltaPercent": 1362.962962962963
+    },
+    "nonValidatorTime": {
+     "iae": 97507.29529999998,
+     "baseline": 183958.30440000002,
+     "delta": -86451.00910000004,
+     "deltaPercent": -46.99489342542561
+    },
+    "machineFeedback": {
+     "iae": 259632.2953,
+     "baseline": 348121.3044,
+     "delta": -88489.00910000002,
+     "deltaPercent": -25.41901572284239
+    }
+   }
+  },
+  {
+   "campaign": "step-5",
+   "pass": 1,
+   "track": "governance",
+   "scope": "all",
+   "pairs": 25,
+   "primaryMetric": "governanceNet",
+   "iaeFasterPairs": 16,
+   "zeroValidatorPairs": 10,
+   "totals": {
+    "validatorRuns": {
+     "iae": 61,
+     "baseline": 61,
+     "delta": 0,
+     "deltaPercent": 0
+    },
+    "validatorTime": {
+     "iae": 320974,
+     "baseline": 314143,
+     "delta": 6831,
+     "deltaPercent": 2.174487414967069
+    },
+    "payloadBytes": {
+     "iae": 1122336898,
+     "baseline": 1429127345,
+     "delta": -306790447,
+     "deltaPercent": -21.466977598136996
+    },
+    "cacheLookups": {
+     "iae": 193,
+     "baseline": 130,
+     "delta": 63,
+     "deltaPercent": 48.46153846153846
+    },
+    "dispatches": {
+     "iae": 69,
+     "baseline": 61,
+     "delta": 8,
+     "deltaPercent": 13.114754098360656
+    },
+    "controllerCpu": {
+     "iae": 76203.125,
+     "baseline": 66375,
+     "delta": 9828.125,
+     "deltaPercent": 14.806967984934087
+    },
+    "nonValidatorTime": {
+     "iae": 143707.95650000003,
+     "baseline": 248974.02619999996,
+     "delta": -105266.06969999993,
+     "deltaPercent": -42.279940324152555
+    },
+    "machineFeedback": {
+     "iae": 328371.95650000003,
+     "baseline": 433843.0262,
+     "delta": -105471.0697,
+     "deltaPercent": -24.31088281487743
+    },
+    "governanceGross": {
+     "iae": 338710.85109999997,
+     "baseline": 454137.2788999999,
+     "delta": -115426.42779999995,
+     "deltaPercent": -25.416637911686742
+    },
+    "syntheticHumanDelay": {
+     "iae": 329.6778,
+     "baseline": 322.7119,
+     "delta": 6.965899999999976,
+     "deltaPercent": 2.158550707302698
+    },
+    "governanceNet": {
+     "iae": 338381.1733,
+     "baseline": 453814.5669999999,
+     "delta": -115433.3936999999,
+     "deltaPercent": -25.43624689332635
+    }
+   }
+  },
+  {
+   "campaign": "step-5",
+   "pass": 1,
+   "track": "governance",
+   "scope": "source-history",
+   "pairs": 20,
+   "primaryMetric": "governanceNet",
+   "iaeFasterPairs": 12,
+   "zeroValidatorPairs": 8,
+   "totals": {
+    "validatorRuns": {
+     "iae": 52,
+     "baseline": 52,
+     "delta": 0,
+     "deltaPercent": 0
+    },
+    "validatorTime": {
+     "iae": 284283,
+     "baseline": 278827,
+     "delta": 5456,
+     "deltaPercent": 1.9567688925391014
+    },
+    "payloadBytes": {
+     "iae": 895779595,
+     "baseline": 1252964514,
+     "delta": -357184919,
+     "deltaPercent": -28.50718555944674
+    },
+    "cacheLookups": {
+     "iae": 160,
+     "baseline": 99,
+     "delta": 61,
+     "deltaPercent": 61.61616161616162
+    },
+    "dispatches": {
+     "iae": 59,
+     "baseline": 52,
+     "delta": 7,
+     "deltaPercent": 13.461538461538462
+    },
+    "controllerCpu": {
+     "iae": 59625,
+     "baseline": 49687.5,
+     "delta": 9937.5,
+     "deltaPercent": 20
+    },
+    "nonValidatorTime": {
+     "iae": 107106.83660000002,
+     "baseline": 184570.3447,
+     "delta": -77463.50809999996,
+     "deltaPercent": -41.96963939462154
+    },
+    "machineFeedback": {
+     "iae": 272927.83660000004,
+     "baseline": 350341.3447,
+     "delta": -77413.50809999998,
+     "deltaPercent": -22.096595012584014
+    },
+    "governanceGross": {
+     "iae": 281130.89019999997,
+     "baseline": 366151.86329999997,
+     "delta": -85020.9731,
+     "deltaPercent": -23.220139407112505
+    },
+    "syntheticHumanDelay": {
+     "iae": 222.7287,
+     "baseline": 218.58960000000002,
+     "delta": 4.139099999999985,
+     "deltaPercent": 1.8935484579321178
+    },
+    "governanceNet": {
+     "iae": 280908.1615,
+     "baseline": 365933.27369999996,
+     "delta": -85025.11219999997,
+     "deltaPercent": -23.23514102456433
+    }
+   }
+  },
+  {
+   "campaign": "step-5",
+   "pass": 1,
+   "track": "governance",
+   "scope": "temporal-history",
+   "pairs": 5,
+   "primaryMetric": "governanceNet",
+   "iaeFasterPairs": 4,
+   "zeroValidatorPairs": 2,
+   "totals": {
+    "validatorRuns": {
+     "iae": 9,
+     "baseline": 9,
+     "delta": 0,
+     "deltaPercent": 0
+    },
+    "validatorTime": {
+     "iae": 36691,
+     "baseline": 35316,
+     "delta": 1375,
+     "deltaPercent": 3.893419413297089
+    },
+    "payloadBytes": {
+     "iae": 226557303,
+     "baseline": 176162831,
+     "delta": 50394472,
+     "deltaPercent": 28.60675643887671
+    },
+    "cacheLookups": {
+     "iae": 33,
+     "baseline": 31,
+     "delta": 2,
+     "deltaPercent": 6.451612903225806
+    },
+    "dispatches": {
+     "iae": 10,
+     "baseline": 9,
+     "delta": 1,
+     "deltaPercent": 11.11111111111111
+    },
+    "controllerCpu": {
+     "iae": 16578.125,
+     "baseline": 16687.5,
+     "delta": -109.375,
+     "deltaPercent": -0.6554307116104869
+    },
+    "nonValidatorTime": {
+     "iae": 36601.119900000005,
+     "baseline": 64403.68149999999,
+     "delta": -27802.561599999986,
+     "deltaPercent": -43.1692116855152
+    },
+    "machineFeedback": {
+     "iae": 55444.11989999999,
+     "baseline": 83501.68149999999,
+     "delta": -28057.5616,
+     "deltaPercent": -33.601193528060875
+    },
+    "governanceGross": {
+     "iae": 57579.960900000005,
+     "baseline": 87985.41560000001,
+     "delta": -30405.454700000002,
+     "deltaPercent": -34.55738032565479
+    },
+    "syntheticHumanDelay": {
+     "iae": 106.9491,
+     "baseline": 104.1223,
+     "delta": 2.8268000000000058,
+     "deltaPercent": 2.7148843235310838
+    },
+    "governanceNet": {
+     "iae": 57473.01179999999,
+     "baseline": 87881.29329999999,
+     "delta": -30408.281499999997,
+     "deltaPercent": -34.601540735404726
+    }
+   }
+  },
+  {
+   "campaign": "step-5",
+   "pass": 2,
+   "track": "fixed-p1",
+   "scope": "all",
+   "pairs": 15,
+   "primaryMetric": "machineFeedback",
+   "iaeFasterPairs": 14,
+   "zeroValidatorPairs": 4,
+   "totals": {
+    "validatorRuns": {
+     "iae": 57,
+     "baseline": 57,
+     "delta": 0,
+     "deltaPercent": 0
+    },
+    "validatorTime": {
+     "iae": 284610,
+     "baseline": 281423,
+     "delta": 3187,
+     "deltaPercent": 1.1324589674617924
+    },
+    "payloadBytes": {
+     "iae": 895952405,
+     "baseline": 1216144851,
+     "delta": -320192446,
+     "deltaPercent": -26.328479353155604
+    },
+    "cacheLookups": {
+     "iae": 158,
+     "baseline": 113,
+     "delta": 45,
+     "deltaPercent": 39.823008849557525
+    },
+    "dispatches": {
+     "iae": 64,
+     "baseline": 57,
+     "delta": 7,
+     "deltaPercent": 12.280701754385966
+    },
+    "controllerCpu": {
+     "iae": 42109.375,
+     "baseline": 2875,
+     "delta": 39234.375,
+     "deltaPercent": 1364.6739130434783
+    },
+    "nonValidatorTime": {
+     "iae": 74820.75189999999,
+     "baseline": 176791.03340000001,
+     "delta": -101970.28150000003,
+     "deltaPercent": -57.67842380856857
+    },
+    "machineFeedback": {
+     "iae": 238989.7519,
+     "baseline": 343619.0334,
+     "delta": -104629.28150000001,
+     "deltaPercent": -30.44921012224697
+    }
+   }
+  },
+  {
+   "campaign": "step-5",
+   "pass": 2,
+   "track": "fixed-p1",
+   "scope": "source-history",
+   "pairs": 15,
+   "primaryMetric": "machineFeedback",
+   "iaeFasterPairs": 14,
+   "zeroValidatorPairs": 4,
+   "totals": {
+    "validatorRuns": {
+     "iae": 57,
+     "baseline": 57,
+     "delta": 0,
+     "deltaPercent": 0
+    },
+    "validatorTime": {
+     "iae": 284610,
+     "baseline": 281423,
+     "delta": 3187,
+     "deltaPercent": 1.1324589674617924
+    },
+    "payloadBytes": {
+     "iae": 895952405,
+     "baseline": 1216144851,
+     "delta": -320192446,
+     "deltaPercent": -26.328479353155604
+    },
+    "cacheLookups": {
+     "iae": 158,
+     "baseline": 113,
+     "delta": 45,
+     "deltaPercent": 39.823008849557525
+    },
+    "dispatches": {
+     "iae": 64,
+     "baseline": 57,
+     "delta": 7,
+     "deltaPercent": 12.280701754385966
+    },
+    "controllerCpu": {
+     "iae": 42109.375,
+     "baseline": 2875,
+     "delta": 39234.375,
+     "deltaPercent": 1364.6739130434783
+    },
+    "nonValidatorTime": {
+     "iae": 74820.75189999999,
+     "baseline": 176791.03340000001,
+     "delta": -101970.28150000003,
+     "deltaPercent": -57.67842380856857
+    },
+    "machineFeedback": {
+     "iae": 238989.7519,
+     "baseline": 343619.0334,
+     "delta": -104629.28150000001,
+     "deltaPercent": -30.44921012224697
+    }
+   }
+  },
+  {
+   "campaign": "step-5",
+   "pass": 2,
+   "track": "governance",
+   "scope": "all",
+   "pairs": 25,
+   "primaryMetric": "governanceNet",
+   "iaeFasterPairs": 16,
+   "zeroValidatorPairs": 10,
+   "totals": {
+    "validatorRuns": {
+     "iae": 61,
+     "baseline": 61,
+     "delta": 0,
+     "deltaPercent": 0
+    },
+    "validatorTime": {
+     "iae": 319947,
+     "baseline": 316397,
+     "delta": 3550,
+     "deltaPercent": 1.1220081100642547
+    },
+    "payloadBytes": {
+     "iae": 1122336692,
+     "baseline": 1429127378,
+     "delta": -306790686,
+     "deltaPercent": -21.466993825934527
+    },
+    "cacheLookups": {
+     "iae": 193,
+     "baseline": 130,
+     "delta": 63,
+     "deltaPercent": 48.46153846153846
+    },
+    "dispatches": {
+     "iae": 69,
+     "baseline": 61,
+     "delta": 8,
+     "deltaPercent": 13.114754098360656
+    },
+    "controllerCpu": {
+     "iae": 76125,
+     "baseline": 66437.5,
+     "delta": 9687.5,
+     "deltaPercent": 14.58137347130762
+    },
+    "nonValidatorTime": {
+     "iae": 146155.8731,
+     "baseline": 251162.20630000005,
+     "delta": -105006.33320000005,
+     "deltaPercent": -41.8081743853514
+    },
+    "machineFeedback": {
+     "iae": 333922.8731,
+     "baseline": 436178.2062999999,
+     "delta": -102255.33319999988,
+     "deltaPercent": -23.443476020365278
+    },
+    "governanceGross": {
+     "iae": 344305.0407,
+     "baseline": 456721.67199999996,
+     "delta": -112416.63129999995,
+     "deltaPercent": -24.613815851506157
+    },
+    "syntheticHumanDelay": {
+     "iae": 333.0483,
+     "baseline": 307.4498,
+     "delta": 25.5985,
+     "deltaPercent": 8.326074695771474
+    },
+    "governanceNet": {
+     "iae": 343971.99240000005,
+     "baseline": 456414.2222,
+     "delta": -112442.22979999997,
+     "deltaPercent": -24.636004824303647
+    }
+   }
+  },
+  {
+   "campaign": "step-5",
+   "pass": 2,
+   "track": "governance",
+   "scope": "source-history",
+   "pairs": 20,
+   "primaryMetric": "governanceNet",
+   "iaeFasterPairs": 12,
+   "zeroValidatorPairs": 8,
+   "totals": {
+    "validatorRuns": {
+     "iae": 52,
+     "baseline": 52,
+     "delta": 0,
+     "deltaPercent": 0
+    },
+    "validatorTime": {
+     "iae": 282535,
+     "baseline": 280499,
+     "delta": 2036,
+     "deltaPercent": 0.7258492900152942
+    },
+    "payloadBytes": {
+     "iae": 895779535,
+     "baseline": 1252964542,
+     "delta": -357185007,
+     "deltaPercent": -28.507191945739834
+    },
+    "cacheLookups": {
+     "iae": 160,
+     "baseline": 99,
+     "delta": 61,
+     "deltaPercent": 61.61616161616162
+    },
+    "dispatches": {
+     "iae": 59,
+     "baseline": 52,
+     "delta": 7,
+     "deltaPercent": 13.461538461538462
+    },
+    "controllerCpu": {
+     "iae": 59390.625,
+     "baseline": 49406.25,
+     "delta": 9984.375,
+     "deltaPercent": 20.20872865275142
+    },
+    "nonValidatorTime": {
+     "iae": 110312.4981,
+     "baseline": 186360.21550000005,
+     "delta": -76047.71740000005,
+     "deltaPercent": -40.80684130782196
+    },
+    "machineFeedback": {
+     "iae": 277376.49809999997,
+     "baseline": 351731.21549999993,
+     "delta": -74354.71739999996,
+     "deltaPercent": -21.13964132933205
+    },
+    "governanceGross": {
+     "iae": 285599.11510000005,
+     "baseline": 367707.2882,
+     "delta": -82108.17309999996,
+     "deltaPercent": -22.32976493393311
+    },
+    "syntheticHumanDelay": {
+     "iae": 215.37689999999998,
+     "baseline": 197.1475,
+     "delta": 18.22939999999997,
+     "deltaPercent": 9.246579337805434
+    },
+    "governanceNet": {
+     "iae": 285383.7382000001,
+     "baseline": 367510.14070000005,
+     "delta": -82126.40249999997,
+     "deltaPercent": -22.346703778995874
+    }
+   }
+  },
+  {
+   "campaign": "step-5",
+   "pass": 2,
+   "track": "governance",
+   "scope": "temporal-history",
+   "pairs": 5,
+   "primaryMetric": "governanceNet",
+   "iaeFasterPairs": 4,
+   "zeroValidatorPairs": 2,
+   "totals": {
+    "validatorRuns": {
+     "iae": 9,
+     "baseline": 9,
+     "delta": 0,
+     "deltaPercent": 0
+    },
+    "validatorTime": {
+     "iae": 37412,
+     "baseline": 35898,
+     "delta": 1514,
+     "deltaPercent": 4.217505153490445
+    },
+    "payloadBytes": {
+     "iae": 226557157,
+     "baseline": 176162836,
+     "delta": 50394321,
+     "deltaPercent": 28.606669910786405
+    },
+    "cacheLookups": {
+     "iae": 33,
+     "baseline": 31,
+     "delta": 2,
+     "deltaPercent": 6.451612903225806
+    },
+    "dispatches": {
+     "iae": 10,
+     "baseline": 9,
+     "delta": 1,
+     "deltaPercent": 11.11111111111111
+    },
+    "controllerCpu": {
+     "iae": 16734.375,
+     "baseline": 17031.25,
+     "delta": -296.875,
+     "deltaPercent": -1.7431192660550459
+    },
+    "nonValidatorTime": {
+     "iae": 35843.375,
+     "baseline": 64801.9908,
+     "delta": -28958.6158,
+     "deltaPercent": -44.68784900355253
+    },
+    "machineFeedback": {
+     "iae": 56546.375,
+     "baseline": 84446.9908,
+     "delta": -27900.6158,
+     "deltaPercent": -33.03920664985969
+    },
+    "governanceGross": {
+     "iae": 58705.9256,
+     "baseline": 89014.38380000001,
+     "delta": -30308.45820000001,
+     "deltaPercent": -34.048944570686345
+    },
+    "syntheticHumanDelay": {
+     "iae": 117.6714,
+     "baseline": 110.3023,
+     "delta": 7.369100000000003,
+     "deltaPercent": 6.680821705440415
+    },
+    "governanceNet": {
+     "iae": 58588.254199999996,
+     "baseline": 88904.0815,
+     "delta": -30315.827300000004,
+     "deltaPercent": -34.09947753636036
+    }
+   }
+  },
+  {
+   "campaign": "governance-step-5",
+   "pass": 1,
+   "track": "fixed-p1",
+   "scope": "all",
+   "pairs": 15,
+   "primaryMetric": "machineFeedback",
+   "iaeFasterPairs": 13,
+   "zeroValidatorPairs": 4,
+   "totals": {
+    "validatorRuns": {
+     "iae": 57,
+     "baseline": 57,
+     "delta": 0,
+     "deltaPercent": 0
+    },
+    "validatorTime": {
+     "iae": 288822,
+     "baseline": 277574,
+     "delta": 11248,
+     "deltaPercent": 4.0522527326046385
+    },
+    "payloadBytes": {
+     "iae": 895947785,
+     "baseline": 1216144842,
+     "delta": -320197057,
+     "deltaPercent": -26.328858696914985
+    },
+    "cacheLookups": {
+     "iae": 158,
+     "baseline": 113,
+     "delta": 45,
+     "deltaPercent": 39.823008849557525
+    },
+    "dispatches": {
+     "iae": 64,
+     "baseline": 57,
+     "delta": 7,
+     "deltaPercent": 12.280701754385966
+    },
+    "controllerCpu": {
+     "iae": 42984.375,
+     "baseline": 3015.625,
+     "delta": 39968.75,
+     "deltaPercent": 1325.3886010362694
+    },
+    "nonValidatorTime": {
+     "iae": 74479.8187,
+     "baseline": 163295.4637,
+     "delta": -88815.64499999999,
+     "deltaPercent": -54.3895359905212
+    },
+    "machineFeedback": {
+     "iae": 243119.81869999995,
+     "baseline": 327867.4637000001,
+     "delta": -84747.64500000014,
+     "deltaPercent": -25.84814121035948
+    }
+   }
+  },
+  {
+   "campaign": "governance-step-5",
+   "pass": 1,
+   "track": "fixed-p1",
+   "scope": "source-history",
+   "pairs": 15,
+   "primaryMetric": "machineFeedback",
+   "iaeFasterPairs": 13,
+   "zeroValidatorPairs": 4,
+   "totals": {
+    "validatorRuns": {
+     "iae": 57,
+     "baseline": 57,
+     "delta": 0,
+     "deltaPercent": 0
+    },
+    "validatorTime": {
+     "iae": 288822,
+     "baseline": 277574,
+     "delta": 11248,
+     "deltaPercent": 4.0522527326046385
+    },
+    "payloadBytes": {
+     "iae": 895947785,
+     "baseline": 1216144842,
+     "delta": -320197057,
+     "deltaPercent": -26.328858696914985
+    },
+    "cacheLookups": {
+     "iae": 158,
+     "baseline": 113,
+     "delta": 45,
+     "deltaPercent": 39.823008849557525
+    },
+    "dispatches": {
+     "iae": 64,
+     "baseline": 57,
+     "delta": 7,
+     "deltaPercent": 12.280701754385966
+    },
+    "controllerCpu": {
+     "iae": 42984.375,
+     "baseline": 3015.625,
+     "delta": 39968.75,
+     "deltaPercent": 1325.3886010362694
+    },
+    "nonValidatorTime": {
+     "iae": 74479.8187,
+     "baseline": 163295.4637,
+     "delta": -88815.64499999999,
+     "deltaPercent": -54.3895359905212
+    },
+    "machineFeedback": {
+     "iae": 243119.81869999995,
+     "baseline": 327867.4637000001,
+     "delta": -84747.64500000014,
+     "deltaPercent": -25.84814121035948
+    }
+   }
+  },
+  {
+   "campaign": "governance-step-5",
+   "pass": 1,
+   "track": "governance",
+   "scope": "all",
+   "pairs": 25,
+   "primaryMetric": "governanceNet",
+   "iaeFasterPairs": 17,
+   "zeroValidatorPairs": 10,
+   "totals": {
+    "validatorRuns": {
+     "iae": 61,
+     "baseline": 61,
+     "delta": 0,
+     "deltaPercent": 0
+    },
+    "validatorTime": {
+     "iae": 320790,
+     "baseline": 312352,
+     "delta": 8438,
+     "deltaPercent": 2.7014394017006453
+    },
+    "payloadBytes": {
+     "iae": 1122019786,
+     "baseline": 1429127366,
+     "delta": -307107580,
+     "deltaPercent": -21.48916795705667
+    },
+    "cacheLookups": {
+     "iae": 193,
+     "baseline": 130,
+     "delta": 63,
+     "deltaPercent": 48.46153846153846
+    },
+    "dispatches": {
+     "iae": 69,
+     "baseline": 61,
+     "delta": 8,
+     "deltaPercent": 13.114754098360656
+    },
+    "controllerCpu": {
+     "iae": 74656.25,
+     "baseline": 65671.875,
+     "delta": 8984.375,
+     "deltaPercent": 13.680704258862717
+    },
+    "nonValidatorTime": {
+     "iae": 129205.39449999998,
+     "baseline": 270244.427,
+     "delta": -141039.03250000003,
+     "deltaPercent": -52.18943238374349
+    },
+    "machineFeedback": {
+     "iae": 313586.39450000005,
+     "baseline": 453486.42699999997,
+     "delta": -139900.0324999999,
+     "deltaPercent": -30.849883077095914
+    },
+    "governanceGross": {
+     "iae": 323710.91579999996,
+     "baseline": 474443.23280000006,
+     "delta": -150732.3170000001,
+     "deltaPercent": -31.77035872351473
+    },
+    "syntheticHumanDelay": {
+     "iae": 318.7099,
+     "baseline": 315.1297,
+     "delta": 3.5801999999999907,
+     "deltaPercent": 1.136103642405013
+    },
+    "governanceNet": {
+     "iae": 323392.20589999994,
+     "baseline": 474128.10310000007,
+     "delta": -150735.89720000012,
+     "deltaPercent": -31.792230035393594
+    }
+   }
+  },
+  {
+   "campaign": "governance-step-5",
+   "pass": 1,
+   "track": "governance",
+   "scope": "source-history",
+   "pairs": 20,
+   "primaryMetric": "governanceNet",
+   "iaeFasterPairs": 13,
+   "zeroValidatorPairs": 8,
+   "totals": {
+    "validatorRuns": {
+     "iae": 52,
+     "baseline": 52,
+     "delta": 0,
+     "deltaPercent": 0
+    },
+    "validatorTime": {
+     "iae": 284381,
+     "baseline": 277221,
+     "delta": 7160,
+     "deltaPercent": 2.5827769180545483
+    },
+    "payloadBytes": {
+     "iae": 895779533,
+     "baseline": 1252964529,
+     "delta": -357184996,
+     "deltaPercent": -28.507191363595258
+    },
+    "cacheLookups": {
+     "iae": 160,
+     "baseline": 99,
+     "delta": 61,
+     "deltaPercent": 61.61616161616162
+    },
+    "dispatches": {
+     "iae": 59,
+     "baseline": 52,
+     "delta": 7,
+     "deltaPercent": 13.461538461538462
+    },
+    "controllerCpu": {
+     "iae": 58187.5,
+     "baseline": 48750,
+     "delta": 9437.5,
+     "deltaPercent": 19.358974358974358
+    },
+    "nonValidatorTime": {
+     "iae": 93029.17959999999,
+     "baseline": 199294.0583,
+     "delta": -106264.87870000002,
+     "deltaPercent": -53.32064568630444
+    },
+    "machineFeedback": {
+     "iae": 258134.1796,
+     "baseline": 363062.0583,
+     "delta": -104927.87869999997,
+     "deltaPercent": -28.9008108396988
+    },
+    "governanceGross": {
+     "iae": 266155.0883,
+     "baseline": 379127.1031,
+     "delta": -112972.0148,
+     "deltaPercent": -29.79792630921511
+    },
+    "syntheticHumanDelay": {
+     "iae": 218.6687,
+     "baseline": 212.7156,
+     "delta": 5.953100000000006,
+     "deltaPercent": 2.798619377234207
+    },
+    "governanceNet": {
+     "iae": 265936.41959999996,
+     "baseline": 378914.3875,
+     "delta": -112977.96790000005,
+     "deltaPercent": -29.816225413187837
+    }
+   }
+  },
+  {
+   "campaign": "governance-step-5",
+   "pass": 1,
+   "track": "governance",
+   "scope": "temporal-history",
+   "pairs": 5,
+   "primaryMetric": "governanceNet",
+   "iaeFasterPairs": 4,
+   "zeroValidatorPairs": 2,
+   "totals": {
+    "validatorRuns": {
+     "iae": 9,
+     "baseline": 9,
+     "delta": 0,
+     "deltaPercent": 0
+    },
+    "validatorTime": {
+     "iae": 36409,
+     "baseline": 35131,
+     "delta": 1278,
+     "deltaPercent": 3.6378127579630526
+    },
+    "payloadBytes": {
+     "iae": 226240253,
+     "baseline": 176162837,
+     "delta": 50077416,
+     "deltaPercent": 28.426776528354843
+    },
+    "cacheLookups": {
+     "iae": 33,
+     "baseline": 31,
+     "delta": 2,
+     "deltaPercent": 6.451612903225806
+    },
+    "dispatches": {
+     "iae": 10,
+     "baseline": 9,
+     "delta": 1,
+     "deltaPercent": 11.11111111111111
+    },
+    "controllerCpu": {
+     "iae": 16468.75,
+     "baseline": 16921.875,
+     "delta": -453.125,
+     "deltaPercent": -2.677746999076639
+    },
+    "nonValidatorTime": {
+     "iae": 36176.2149,
+     "baseline": 70950.36869999999,
+     "delta": -34774.15379999999,
+     "deltaPercent": -49.01194234385987
+    },
+    "machineFeedback": {
+     "iae": 55452.2149,
+     "baseline": 90424.36869999999,
+     "delta": -34972.15379999999,
+     "deltaPercent": -38.675585246303186
+    },
+    "governanceGross": {
+     "iae": 57555.8275,
+     "baseline": 95316.1297,
+     "delta": -37760.302200000006,
+     "deltaPercent": -39.61585758763766
+    },
+    "syntheticHumanDelay": {
+     "iae": 100.0412,
+     "baseline": 102.4141,
+     "delta": -2.3729000000000013,
+     "deltaPercent": -2.3169661208759353
+    },
+    "governanceNet": {
+     "iae": 57455.7863,
+     "baseline": 95213.7156,
+     "delta": -37757.929299999996,
+     "deltaPercent": -39.655977147897374
+    }
+   }
+  },
+  {
+   "campaign": "governance-step-5",
+   "pass": 2,
+   "track": "fixed-p1",
+   "scope": "all",
+   "pairs": 15,
+   "primaryMetric": "machineFeedback",
+   "iaeFasterPairs": 14,
+   "zeroValidatorPairs": 4,
+   "totals": {
+    "validatorRuns": {
+     "iae": 57,
+     "baseline": 57,
+     "delta": 0,
+     "deltaPercent": 0
+    },
+    "validatorTime": {
+     "iae": 282812,
+     "baseline": 276803,
+     "delta": 6009,
+     "deltaPercent": 2.170857974805186
+    },
+    "payloadBytes": {
+     "iae": 895946897,
+     "baseline": 1216144842,
+     "delta": -320197945,
+     "deltaPercent": -26.32893171453339
+    },
+    "cacheLookups": {
+     "iae": 158,
+     "baseline": 113,
+     "delta": 45,
+     "deltaPercent": 39.823008849557525
+    },
+    "dispatches": {
+     "iae": 64,
+     "baseline": 57,
+     "delta": 7,
+     "deltaPercent": 12.280701754385966
+    },
+    "controllerCpu": {
+     "iae": 43062.5,
+     "baseline": 3109.375,
+     "delta": 39953.125,
+     "deltaPercent": 1284.9246231155778
+    },
+    "nonValidatorTime": {
+     "iae": 72667.5082,
+     "baseline": 171223.44579999996,
+     "delta": -98555.93759999996,
+     "deltaPercent": -57.559837754415746
+    },
+    "machineFeedback": {
+     "iae": 236235.50819999998,
+     "baseline": 335108.4458,
+     "delta": -98872.9376,
+     "deltaPercent": -29.50475848615571
+    }
+   }
+  },
+  {
+   "campaign": "governance-step-5",
+   "pass": 2,
+   "track": "fixed-p1",
+   "scope": "source-history",
+   "pairs": 15,
+   "primaryMetric": "machineFeedback",
+   "iaeFasterPairs": 14,
+   "zeroValidatorPairs": 4,
+   "totals": {
+    "validatorRuns": {
+     "iae": 57,
+     "baseline": 57,
+     "delta": 0,
+     "deltaPercent": 0
+    },
+    "validatorTime": {
+     "iae": 282812,
+     "baseline": 276803,
+     "delta": 6009,
+     "deltaPercent": 2.170857974805186
+    },
+    "payloadBytes": {
+     "iae": 895946897,
+     "baseline": 1216144842,
+     "delta": -320197945,
+     "deltaPercent": -26.32893171453339
+    },
+    "cacheLookups": {
+     "iae": 158,
+     "baseline": 113,
+     "delta": 45,
+     "deltaPercent": 39.823008849557525
+    },
+    "dispatches": {
+     "iae": 64,
+     "baseline": 57,
+     "delta": 7,
+     "deltaPercent": 12.280701754385966
+    },
+    "controllerCpu": {
+     "iae": 43062.5,
+     "baseline": 3109.375,
+     "delta": 39953.125,
+     "deltaPercent": 1284.9246231155778
+    },
+    "nonValidatorTime": {
+     "iae": 72667.5082,
+     "baseline": 171223.44579999996,
+     "delta": -98555.93759999996,
+     "deltaPercent": -57.559837754415746
+    },
+    "machineFeedback": {
+     "iae": 236235.50819999998,
+     "baseline": 335108.4458,
+     "delta": -98872.9376,
+     "deltaPercent": -29.50475848615571
+    }
+   }
+  },
+  {
+   "campaign": "governance-step-5",
+   "pass": 2,
+   "track": "governance",
+   "scope": "all",
+   "pairs": 25,
+   "primaryMetric": "governanceNet",
+   "iaeFasterPairs": 15,
+   "zeroValidatorPairs": 10,
+   "totals": {
+    "validatorRuns": {
+     "iae": 61,
+     "baseline": 61,
+     "delta": 0,
+     "deltaPercent": 0
+    },
+    "validatorTime": {
+     "iae": 322288,
+     "baseline": 311084,
+     "delta": 11204,
+     "deltaPercent": 3.601599567962351
+    },
+    "payloadBytes": {
+     "iae": 1122019734,
+     "baseline": 1429127383,
+     "delta": -307107649,
+     "deltaPercent": -21.4891725295561
+    },
+    "cacheLookups": {
+     "iae": 193,
+     "baseline": 130,
+     "delta": 63,
+     "deltaPercent": 48.46153846153846
+    },
+    "dispatches": {
+     "iae": 69,
+     "baseline": 61,
+     "delta": 8,
+     "deltaPercent": 13.114754098360656
+    },
+    "controllerCpu": {
+     "iae": 73375,
+     "baseline": 65500,
+     "delta": 7875,
+     "deltaPercent": 12.022900763358779
+    },
+    "nonValidatorTime": {
+     "iae": 137592.34919999997,
+     "baseline": 254354.1451,
+     "delta": -116761.79590000003,
+     "deltaPercent": -45.90520663781392
+    },
+    "machineFeedback": {
+     "iae": 326029.34920000006,
+     "baseline": 437297.14509999997,
+     "delta": -111267.79589999991,
+     "deltaPercent": -25.444436842722922
+    },
+    "governanceGross": {
+     "iae": 336083.50009999995,
+     "baseline": 457597.3239,
+     "delta": -121513.82380000007,
+     "deltaPercent": -26.554749657267404
+    },
+    "syntheticHumanDelay": {
+     "iae": 346.0926,
+     "baseline": 316.07980000000003,
+     "delta": 30.01279999999997,
+     "deltaPercent": 9.495323649280962
+    },
+    "governanceNet": {
+     "iae": 335737.4075,
+     "baseline": 457281.2441,
+     "delta": -121543.83660000004,
+     "deltaPercent": -26.579668020108073
+    }
+   }
+  },
+  {
+   "campaign": "governance-step-5",
+   "pass": 2,
+   "track": "governance",
+   "scope": "source-history",
+   "pairs": 20,
+   "primaryMetric": "governanceNet",
+   "iaeFasterPairs": 11,
+   "zeroValidatorPairs": 8,
+   "totals": {
+    "validatorRuns": {
+     "iae": 52,
+     "baseline": 52,
+     "delta": 0,
+     "deltaPercent": 0
+    },
+    "validatorTime": {
+     "iae": 286154,
+     "baseline": 276574,
+     "delta": 9580,
+     "deltaPercent": 3.463810770354408
+    },
+    "payloadBytes": {
+     "iae": 895779539,
+     "baseline": 1252964545,
+     "delta": -357185006,
+     "deltaPercent": -28.507191797673734
+    },
+    "cacheLookups": {
+     "iae": 160,
+     "baseline": 99,
+     "delta": 61,
+     "deltaPercent": 61.61616161616162
+    },
+    "dispatches": {
+     "iae": 59,
+     "baseline": 52,
+     "delta": 7,
+     "deltaPercent": 13.461538461538462
+    },
+    "controllerCpu": {
+     "iae": 56984.375,
+     "baseline": 49125,
+     "delta": 7859.375,
+     "deltaPercent": 15.998727735368957
+    },
+    "nonValidatorTime": {
+     "iae": 101452.09209999998,
+     "baseline": 193064.6203,
+     "delta": -91612.52820000003,
+     "deltaPercent": -47.45174338915374
+    },
+    "machineFeedback": {
+     "iae": 270739.0921,
+     "baseline": 357369.62029999995,
+     "delta": -86630.52819999994,
+     "deltaPercent": -24.241156292825476
+    },
+    "governanceGross": {
+     "iae": 278694.2506999999,
+     "baseline": 373226.9034,
+     "delta": -94532.6527000001,
+     "deltaPercent": -25.328466902796183
+    },
+    "syntheticHumanDelay": {
+     "iae": 236.70080000000002,
+     "baseline": 209.88240000000002,
+     "delta": 26.818399999999997,
+     "deltaPercent": 12.777822247125053
+    },
+    "governanceNet": {
+     "iae": 278457.5498999999,
+     "baseline": 373017.021,
+     "delta": -94559.47110000008,
+     "deltaPercent": -25.34990785313255
+    }
+   }
+  },
+  {
+   "campaign": "governance-step-5",
+   "pass": 2,
+   "track": "governance",
+   "scope": "temporal-history",
+   "pairs": 5,
+   "primaryMetric": "governanceNet",
+   "iaeFasterPairs": 4,
+   "zeroValidatorPairs": 2,
+   "totals": {
+    "validatorRuns": {
+     "iae": 9,
+     "baseline": 9,
+     "delta": 0,
+     "deltaPercent": 0
+    },
+    "validatorTime": {
+     "iae": 36134,
+     "baseline": 34510,
+     "delta": 1624,
+     "deltaPercent": 4.705882352941177
+    },
+    "payloadBytes": {
+     "iae": 226240195,
+     "baseline": 176162838,
+     "delta": 50077357,
+     "deltaPercent": 28.426742875248184
+    },
+    "cacheLookups": {
+     "iae": 33,
+     "baseline": 31,
+     "delta": 2,
+     "deltaPercent": 6.451612903225806
+    },
+    "dispatches": {
+     "iae": 10,
+     "baseline": 9,
+     "delta": 1,
+     "deltaPercent": 11.11111111111111
+    },
+    "controllerCpu": {
+     "iae": 16390.625,
+     "baseline": 16375,
+     "delta": 15.625,
+     "deltaPercent": 0.09541984732824428
+    },
+    "nonValidatorTime": {
+     "iae": 36140.2571,
+     "baseline": 61289.5248,
+     "delta": -25149.267699999997,
+     "deltaPercent": -41.03354983101451
+    },
+    "machineFeedback": {
+     "iae": 55290.2571,
+     "baseline": 79927.5248,
+     "delta": -24637.267699999997,
+     "deltaPercent": -30.82450978139135
+    },
+    "governanceGross": {
+     "iae": 57389.2494,
+     "baseline": 84370.42050000001,
+     "delta": -26981.171100000007,
+     "deltaPercent": -31.97941996745175
+    },
+    "syntheticHumanDelay": {
+     "iae": 109.3918,
+     "baseline": 106.1974,
+     "delta": 3.1944000000000017,
+     "deltaPercent": 3.007983246294167
+    },
+    "governanceNet": {
+     "iae": 57279.8576,
+     "baseline": 84264.2231,
+     "delta": -26984.3655,
+     "deltaPercent": -32.02351425939866
+    }
+   }
+  }
+ ]
+}

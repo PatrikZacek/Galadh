@@ -1,0 +1,803 @@
+{
+ "schema": "galadh-saifa/1",
+ "note": "Recorded local demonstration with a simulator on December 31, 2026. Times are UTC, truncated to whole seconds.",
+ "repository": "https://github.com/PatrikZacek/saifa-demo",
+ "components": [
+  "api",
+  "arcl",
+  "bridge",
+  "fleet",
+  "modbus"
+ ],
+ "pullRequests": [
+  {
+   "number": 11,
+   "url": "https://github.com/PatrikZacek/saifa-demo/pull/11",
+   "openedAt": "2026-12-31T12:05:01Z",
+   "mergedAt": "2026-12-31T12:12:40Z",
+   "mergeCommit": "46afd1c",
+   "outcome": "merged"
+  },
+  {
+   "number": 12,
+   "url": "https://github.com/PatrikZacek/saifa-demo/pull/12",
+   "openedAt": "2026-12-31T12:15:38Z",
+   "closedAt": "2026-12-31T12:17:56Z",
+   "mergedAt": null,
+   "outcome": "closed without merge"
+  }
+ ],
+ "evaluations": [
+  {
+   "id": "pr-11-check",
+   "label": "Pull request #11: send a docked substitute",
+   "commit": "b23f9f2",
+   "startEvent": "pull request opened on GitHub",
+   "startedAt": "2026-12-31T12:05:01Z",
+   "decidedAt": "2026-12-31T12:06:31Z",
+   "secondsToDecision": 90,
+   "steps": [
+    {
+     "name": "Analyze source",
+     "component": "source",
+     "state": "finished",
+     "outcome": "passed",
+     "startedAt": "2026-12-31T12:05:18Z",
+     "seconds": 0.6,
+     "tests": null
+    },
+    {
+     "name": "Build package",
+     "component": "api",
+     "state": "finished",
+     "outcome": "passed",
+     "startedAt": "2026-12-31T12:05:24Z",
+     "seconds": 24.9,
+     "tests": null
+    },
+    {
+     "name": "Build",
+     "component": "api",
+     "state": "finished",
+     "outcome": "passed",
+     "startedAt": "2026-12-31T12:05:24Z",
+     "seconds": 29.7,
+     "tests": null
+    },
+    {
+     "name": "Build",
+     "component": "fleet",
+     "state": "finished",
+     "outcome": "passed",
+     "startedAt": "2026-12-31T12:05:52Z",
+     "seconds": 16.6,
+     "tests": null
+    },
+    {
+     "name": "Check contract",
+     "component": "api",
+     "state": "finished",
+     "outcome": "passed",
+     "startedAt": "2026-12-31T12:05:57Z",
+     "seconds": 0.4,
+     "tests": null
+    },
+    {
+     "name": "Find tests",
+     "component": "api",
+     "state": "finished",
+     "outcome": "passed",
+     "startedAt": "2026-12-31T12:05:59Z",
+     "seconds": 3.5,
+     "tests": null
+    },
+    {
+     "name": "Find tests",
+     "component": "fleet",
+     "state": "finished",
+     "outcome": "passed",
+     "startedAt": "2026-12-31T12:06:11Z",
+     "seconds": 3.1,
+     "tests": null
+    },
+    {
+     "name": "Run tests",
+     "component": "fleet",
+     "state": "finished",
+     "outcome": "passed",
+     "startedAt": "2026-12-31T12:06:25Z",
+     "seconds": 4.4,
+     "tests": {
+      "passed": 22,
+      "failed": 0
+     }
+    },
+    {
+     "name": "Run tests",
+     "component": "api",
+     "state": "finished",
+     "outcome": "passed",
+     "startedAt": "2026-12-31T12:06:25Z",
+     "seconds": 3.5,
+     "tests": {
+      "passed": 9,
+      "failed": 0
+     }
+    },
+    {
+     "name": "Find tests",
+     "component": "arcl",
+     "state": "reused",
+     "outcome": "passed",
+     "startedAt": "2026-12-21T21:10:55Z",
+     "seconds": 3,
+     "tests": null
+    },
+    {
+     "name": "Find tests",
+     "component": "modbus",
+     "state": "reused",
+     "outcome": "passed",
+     "startedAt": "2026-12-21T21:11:12Z",
+     "seconds": 3,
+     "tests": null
+    },
+    {
+     "name": "Build",
+     "component": "arcl",
+     "state": "reused",
+     "outcome": "passed",
+     "startedAt": "2026-12-21T21:10:43Z",
+     "seconds": 10.4,
+     "tests": null
+    },
+    {
+     "name": "Find tests",
+     "component": "bridge",
+     "state": "reused",
+     "outcome": "passed",
+     "startedAt": "2026-12-21T21:11:32Z",
+     "seconds": 3,
+     "tests": null
+    },
+    {
+     "name": "Build",
+     "component": "modbus",
+     "state": "reused",
+     "outcome": "passed",
+     "startedAt": "2026-12-21T21:11:00Z",
+     "seconds": 10.2,
+     "tests": null
+    },
+    {
+     "name": "Build",
+     "component": "bridge",
+     "state": "reused",
+     "outcome": "passed",
+     "startedAt": "2026-12-21T21:11:14Z",
+     "seconds": 15.1,
+     "tests": null
+    }
+   ],
+   "decision": "accepted",
+   "requirements": {
+    "total": 17,
+    "new": 8,
+    "reused": 9,
+    "items": [
+     {
+      "requirement": "Unit tests complete",
+      "component": "api",
+      "state": "supported",
+      "evidence": "new"
+     },
+     {
+      "requirement": "Package",
+      "component": "api",
+      "state": "supported",
+      "evidence": "new"
+     },
+     {
+      "requirement": "Build succeeds",
+      "component": "api",
+      "state": "supported",
+      "evidence": "new"
+     },
+     {
+      "requirement": "Unit tests complete",
+      "component": "fleet",
+      "state": "supported",
+      "evidence": "new"
+     },
+     {
+      "requirement": "Declared contract holds",
+      "component": "api",
+      "state": "supported",
+      "evidence": "new"
+     },
+     {
+      "requirement": "Build succeeds",
+      "component": "fleet",
+      "state": "supported",
+      "evidence": "new"
+     },
+     {
+      "requirement": "Unit test member complete",
+      "component": "api",
+      "state": "supported",
+      "evidence": "new"
+     },
+     {
+      "requirement": "Unit test member complete",
+      "component": "fleet",
+      "state": "supported",
+      "evidence": "new"
+     },
+     {
+      "requirement": "Build succeeds",
+      "component": "modbus",
+      "state": "supported",
+      "evidence": "reused"
+     },
+     {
+      "requirement": "Unit tests complete",
+      "component": "arcl",
+      "state": "supported",
+      "evidence": "reused"
+     },
+     {
+      "requirement": "Unit tests complete",
+      "component": "bridge",
+      "state": "supported",
+      "evidence": "reused"
+     },
+     {
+      "requirement": "Unit tests complete",
+      "component": "modbus",
+      "state": "supported",
+      "evidence": "reused"
+     },
+     {
+      "requirement": "Build succeeds",
+      "component": "arcl",
+      "state": "supported",
+      "evidence": "reused"
+     },
+     {
+      "requirement": "Build succeeds",
+      "component": "bridge",
+      "state": "supported",
+      "evidence": "reused"
+     },
+     {
+      "requirement": "Unit test member complete",
+      "component": "arcl",
+      "state": "supported",
+      "evidence": "reused"
+     },
+     {
+      "requirement": "Unit test member complete",
+      "component": "bridge",
+      "state": "supported",
+      "evidence": "reused"
+     },
+     {
+      "requirement": "Unit test member complete",
+      "component": "modbus",
+      "state": "supported",
+      "evidence": "reused"
+     }
+    ]
+   },
+   "affectedComponents": [
+    "api",
+    "fleet"
+   ]
+  },
+  {
+   "id": "release-g9",
+   "label": "Push to main after the merge of #11",
+   "commit": "46afd1c",
+   "startEvent": "merge on GitHub",
+   "startedAt": "2026-12-31T12:12:40Z",
+   "decidedAt": "2026-12-31T12:13:39Z",
+   "secondsToDecision": 59,
+   "steps": [
+    {
+     "name": "Analyze source",
+     "component": "source",
+     "state": "reused",
+     "outcome": null,
+     "startedAt": null,
+     "seconds": null,
+     "tests": null
+    },
+    {
+     "name": "Build package",
+     "component": "api",
+     "state": "finished",
+     "outcome": "passed",
+     "startedAt": "2026-12-31T12:13:09Z",
+     "seconds": 19,
+     "tests": null
+    },
+    {
+     "name": "Find tests",
+     "component": "arcl",
+     "state": "reused",
+     "outcome": "passed",
+     "startedAt": "2026-12-21T21:10:55Z",
+     "seconds": 3,
+     "tests": null
+    },
+    {
+     "name": "Find tests",
+     "component": "modbus",
+     "state": "reused",
+     "outcome": "passed",
+     "startedAt": "2026-12-21T21:11:12Z",
+     "seconds": 3,
+     "tests": null
+    },
+    {
+     "name": "Build",
+     "component": "api",
+     "state": "reused",
+     "outcome": "passed",
+     "startedAt": "2026-12-31T12:05:24Z",
+     "seconds": 29.7,
+     "tests": null
+    },
+    {
+     "name": "Build",
+     "component": "arcl",
+     "state": "reused",
+     "outcome": "passed",
+     "startedAt": "2026-12-21T21:10:43Z",
+     "seconds": 10.4,
+     "tests": null
+    },
+    {
+     "name": "Find tests",
+     "component": "bridge",
+     "state": "reused",
+     "outcome": "passed",
+     "startedAt": "2026-12-21T21:11:32Z",
+     "seconds": 3,
+     "tests": null
+    },
+    {
+     "name": "Build",
+     "component": "modbus",
+     "state": "reused",
+     "outcome": "passed",
+     "startedAt": "2026-12-21T21:11:00Z",
+     "seconds": 10.2,
+     "tests": null
+    },
+    {
+     "name": "Find tests",
+     "component": "api",
+     "state": "reused",
+     "outcome": "passed",
+     "startedAt": "2026-12-31T12:05:59Z",
+     "seconds": 3.5,
+     "tests": null
+    },
+    {
+     "name": "Build",
+     "component": "bridge",
+     "state": "reused",
+     "outcome": "passed",
+     "startedAt": "2026-12-21T21:11:14Z",
+     "seconds": 15.1,
+     "tests": null
+    },
+    {
+     "name": "Find tests",
+     "component": "fleet",
+     "state": "reused",
+     "outcome": "passed",
+     "startedAt": "2026-12-31T12:06:11Z",
+     "seconds": 3.1,
+     "tests": null
+    },
+    {
+     "name": "Build",
+     "component": "fleet",
+     "state": "reused",
+     "outcome": "passed",
+     "startedAt": "2026-12-31T12:05:52Z",
+     "seconds": 16.6,
+     "tests": null
+    }
+   ],
+   "decision": "accepted",
+   "requirements": {
+    "total": 17,
+    "new": 1,
+    "reused": 16,
+    "items": [
+     {
+      "requirement": "Package",
+      "component": "api",
+      "state": "supported",
+      "evidence": "new"
+     },
+     {
+      "requirement": "Unit tests complete",
+      "component": "api",
+      "state": "supported",
+      "evidence": "reused"
+     },
+     {
+      "requirement": "Build succeeds",
+      "component": "modbus",
+      "state": "supported",
+      "evidence": "reused"
+     },
+     {
+      "requirement": "Build succeeds",
+      "component": "api",
+      "state": "supported",
+      "evidence": "reused"
+     },
+     {
+      "requirement": "Unit tests complete",
+      "component": "arcl",
+      "state": "supported",
+      "evidence": "reused"
+     },
+     {
+      "requirement": "Unit tests complete",
+      "component": "bridge",
+      "state": "supported",
+      "evidence": "reused"
+     },
+     {
+      "requirement": "Unit tests complete",
+      "component": "modbus",
+      "state": "supported",
+      "evidence": "reused"
+     },
+     {
+      "requirement": "Unit tests complete",
+      "component": "fleet",
+      "state": "supported",
+      "evidence": "reused"
+     },
+     {
+      "requirement": "Build succeeds",
+      "component": "arcl",
+      "state": "supported",
+      "evidence": "reused"
+     },
+     {
+      "requirement": "Declared contract holds",
+      "component": "api",
+      "state": "supported",
+      "evidence": "reused"
+     },
+     {
+      "requirement": "Build succeeds",
+      "component": "bridge",
+      "state": "supported",
+      "evidence": "reused"
+     },
+     {
+      "requirement": "Build succeeds",
+      "component": "fleet",
+      "state": "supported",
+      "evidence": "reused"
+     },
+     {
+      "requirement": "Unit test member complete",
+      "component": "api",
+      "state": "supported",
+      "evidence": "reused"
+     },
+     {
+      "requirement": "Unit test member complete",
+      "component": "arcl",
+      "state": "supported",
+      "evidence": "reused"
+     },
+     {
+      "requirement": "Unit test member complete",
+      "component": "bridge",
+      "state": "supported",
+      "evidence": "reused"
+     },
+     {
+      "requirement": "Unit test member complete",
+      "component": "modbus",
+      "state": "supported",
+      "evidence": "reused"
+     },
+     {
+      "requirement": "Unit test member complete",
+      "component": "fleet",
+      "state": "supported",
+      "evidence": "reused"
+     }
+    ]
+   },
+   "affectedComponents": []
+  },
+  {
+   "id": "pr-12-check",
+   "label": "Pull request #12: deliberate regression",
+   "commit": "7bf5b30",
+   "startEvent": "pull request opened on GitHub",
+   "startedAt": "2026-12-31T12:15:38Z",
+   "decidedAt": "2026-12-31T12:17:22Z",
+   "secondsToDecision": 104,
+   "steps": [
+    {
+     "name": "Analyze source",
+     "component": "source",
+     "state": "finished",
+     "outcome": "passed",
+     "startedAt": "2026-12-31T12:16:00Z",
+     "seconds": 0.6,
+     "tests": null
+    },
+    {
+     "name": "Build package",
+     "component": "api",
+     "state": "finished",
+     "outcome": "passed",
+     "startedAt": "2026-12-31T12:16:09Z",
+     "seconds": 28.3,
+     "tests": null
+    },
+    {
+     "name": "Build",
+     "component": "api",
+     "state": "finished",
+     "outcome": "passed",
+     "startedAt": "2026-12-31T12:16:09Z",
+     "seconds": 33.8,
+     "tests": null
+    },
+    {
+     "name": "Build",
+     "component": "fleet",
+     "state": "finished",
+     "outcome": "passed",
+     "startedAt": "2026-12-31T12:16:40Z",
+     "seconds": 15.9,
+     "tests": null
+    },
+    {
+     "name": "Check contract",
+     "component": "api",
+     "state": "finished",
+     "outcome": "passed",
+     "startedAt": "2026-12-31T12:16:46Z",
+     "seconds": 0.6,
+     "tests": null
+    },
+    {
+     "name": "Find tests",
+     "component": "api",
+     "state": "finished",
+     "outcome": "passed",
+     "startedAt": "2026-12-31T12:16:48Z",
+     "seconds": 3.1,
+     "tests": null
+    },
+    {
+     "name": "Find tests",
+     "component": "fleet",
+     "state": "finished",
+     "outcome": "passed",
+     "startedAt": "2026-12-31T12:16:59Z",
+     "seconds": 3.1,
+     "tests": null
+    },
+    {
+     "name": "Run tests",
+     "component": "fleet",
+     "state": "finished",
+     "outcome": "failed",
+     "startedAt": "2026-12-31T12:17:16Z",
+     "seconds": 3.8,
+     "tests": {
+      "passed": 21,
+      "failed": 1
+     }
+    },
+    {
+     "name": "Run tests",
+     "component": "api",
+     "state": "finished",
+     "outcome": "passed",
+     "startedAt": "2026-12-31T12:17:16Z",
+     "seconds": 3.8,
+     "tests": {
+      "passed": 9,
+      "failed": 0
+     }
+    },
+    {
+     "name": "Find tests",
+     "component": "arcl",
+     "state": "reused",
+     "outcome": "passed",
+     "startedAt": "2026-12-21T21:10:55Z",
+     "seconds": 3,
+     "tests": null
+    },
+    {
+     "name": "Find tests",
+     "component": "modbus",
+     "state": "reused",
+     "outcome": "passed",
+     "startedAt": "2026-12-21T21:11:12Z",
+     "seconds": 3,
+     "tests": null
+    },
+    {
+     "name": "Build",
+     "component": "arcl",
+     "state": "reused",
+     "outcome": "passed",
+     "startedAt": "2026-12-21T21:10:43Z",
+     "seconds": 10.4,
+     "tests": null
+    },
+    {
+     "name": "Find tests",
+     "component": "bridge",
+     "state": "reused",
+     "outcome": "passed",
+     "startedAt": "2026-12-21T21:11:32Z",
+     "seconds": 3,
+     "tests": null
+    },
+    {
+     "name": "Build",
+     "component": "modbus",
+     "state": "reused",
+     "outcome": "passed",
+     "startedAt": "2026-12-21T21:11:00Z",
+     "seconds": 10.2,
+     "tests": null
+    },
+    {
+     "name": "Build",
+     "component": "bridge",
+     "state": "reused",
+     "outcome": "passed",
+     "startedAt": "2026-12-21T21:11:14Z",
+     "seconds": 15.1,
+     "tests": null
+    }
+   ],
+   "decision": "rejected",
+   "requirements": {
+    "total": 17,
+    "new": 8,
+    "reused": 9,
+    "items": [
+     {
+      "requirement": "Build succeeds",
+      "component": "fleet",
+      "state": "supported",
+      "evidence": "new"
+     },
+     {
+      "requirement": "Declared contract holds",
+      "component": "api",
+      "state": "supported",
+      "evidence": "new"
+     },
+     {
+      "requirement": "Package",
+      "component": "api",
+      "state": "supported",
+      "evidence": "new"
+     },
+     {
+      "requirement": "Unit tests complete",
+      "component": "fleet",
+      "state": "contradicted",
+      "evidence": "new"
+     },
+     {
+      "requirement": "Unit tests complete",
+      "component": "api",
+      "state": "supported",
+      "evidence": "new"
+     },
+     {
+      "requirement": "Build succeeds",
+      "component": "api",
+      "state": "supported",
+      "evidence": "new"
+     },
+     {
+      "requirement": "Unit test member complete",
+      "component": "fleet",
+      "state": "contradicted",
+      "evidence": "new"
+     },
+     {
+      "requirement": "Unit test member complete",
+      "component": "api",
+      "state": "supported",
+      "evidence": "new"
+     },
+     {
+      "requirement": "Build succeeds",
+      "component": "modbus",
+      "state": "supported",
+      "evidence": "reused"
+     },
+     {
+      "requirement": "Unit tests complete",
+      "component": "arcl",
+      "state": "supported",
+      "evidence": "reused"
+     },
+     {
+      "requirement": "Unit tests complete",
+      "component": "bridge",
+      "state": "supported",
+      "evidence": "reused"
+     },
+     {
+      "requirement": "Unit tests complete",
+      "component": "modbus",
+      "state": "supported",
+      "evidence": "reused"
+     },
+     {
+      "requirement": "Build succeeds",
+      "component": "arcl",
+      "state": "supported",
+      "evidence": "reused"
+     },
+     {
+      "requirement": "Build succeeds",
+      "component": "bridge",
+      "state": "supported",
+      "evidence": "reused"
+     },
+     {
+      "requirement": "Unit test member complete",
+      "component": "arcl",
+      "state": "supported",
+      "evidence": "reused"
+     },
+     {
+      "requirement": "Unit test member complete",
+      "component": "bridge",
+      "state": "supported",
+      "evidence": "reused"
+     },
+     {
+      "requirement": "Unit test member complete",
+      "component": "modbus",
+      "state": "supported",
+      "evidence": "reused"
+     }
+    ]
+   },
+   "affectedComponents": [
+    "api",
+    "fleet"
+   ]
+  }
+ ],
+ "deployment": {
+  "release": "g9",
+  "commit": "46afd1c",
+  "target": "local Docker container used by the simulator",
+  "mergedAt": "2026-12-31T12:12:40Z",
+  "verifiedAt": "2026-12-31T12:13:55Z",
+  "secondsFromMergeToVerified": 75,
+  "verification": "The engine read back the installed package and called the running service before it recorded the version as verified."
+ }
+}

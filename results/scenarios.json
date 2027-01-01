@@ -1,0 +1,125 @@
+{
+ "schema": "galadh-scenarios/1",
+ "scenarios": [
+  {
+   "id": "cold",
+   "name": "First run with an empty history",
+   "description": "Everything has to be built and checked. Services and container images are already prepared."
+  },
+  {
+   "id": "warm",
+   "name": "The same request again",
+   "description": "Nothing changed, so no validator has to run."
+  },
+  {
+   "id": "reporting",
+   "name": "A change in one component",
+   "description": "Only the reporting service and what depends on it can be affected."
+  },
+  {
+   "id": "shared",
+   "name": "A change in a shared component",
+   "description": "Every component that uses it has to be checked again."
+  },
+  {
+   "id": "package",
+   "name": "The content of a package changed",
+   "description": "The source is the same but a referenced package is not."
+  },
+  {
+   "id": "sdk",
+   "name": "The SDK configuration changed",
+   "description": "Build inputs changed without a source change."
+  },
+  {
+   "id": "runtime",
+   "name": "The test runtime changed",
+   "description": "The environment of the tests changed without a source change."
+  },
+  {
+   "id": "discovery",
+   "name": "A test project and test cases were added",
+   "description": "The list of required tests grows."
+  },
+  {
+   "id": "discovery-warm",
+   "name": "The same request after adding tests",
+   "description": "Nothing changed since the previous step."
+  },
+  {
+   "id": "reference",
+   "name": "The reference contract changed",
+   "description": "Contract checks have to be repeated."
+  },
+  {
+   "id": "reference-p1",
+   "name": "The reference contract changed back under policy P1",
+   "description": "Contract checks are evaluated against the other reference."
+  },
+  {
+   "id": "configuration",
+   "name": "The runtime configuration changed",
+   "description": "A setting of the service changed without a source change."
+  },
+  {
+   "id": "missing-required",
+   "name": "A required operation is missing",
+   "description": "The correct result is a refusal."
+  },
+  {
+   "id": "restored",
+   "name": "The missing operation was restored",
+   "description": "Earlier results can apply again."
+  },
+  {
+   "id": "image",
+   "name": "Another container image",
+   "description": "Validators have to run in the new environment."
+  },
+  {
+   "id": "image-restored",
+   "name": "The original container image again",
+   "description": "Earlier results can apply again."
+  },
+  {
+   "id": "p1",
+   "name": "A new policy asks for contract evidence",
+   "description": "The code is unchanged. Only the missing evidence should be produced."
+  },
+  {
+   "id": "p2-positive",
+   "name": "A stricter policy, stored report passes",
+   "description": "The decision can be made from a stored report."
+  },
+  {
+   "id": "p2-adverse",
+   "name": "A stricter policy, stored report fails",
+   "description": "A stored report requires a refusal."
+  },
+  {
+   "id": "veto",
+   "name": "A person vetoes the change",
+   "description": "The change must be refused even though its evidence is complete."
+  },
+  {
+   "id": "withdraw",
+   "name": "The veto is withdrawn",
+   "description": "The change can be approved again."
+  },
+  {
+   "id": "event",
+   "name": "An event asks for a fresh check",
+   "description": "The check has to run again even though nothing changed."
+  },
+  {
+   "id": "event-warm",
+   "name": "The same request after the event",
+   "description": "Nothing changed since the fresh check."
+  },
+  {
+   "id": "timer",
+   "name": "Evidence becomes too old",
+   "description": "Includes the wait until the 25-second age limit, so it is not pure checking time."
+  }
+ ]
+}

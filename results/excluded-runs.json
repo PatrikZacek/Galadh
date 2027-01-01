@@ -1,0 +1,132 @@
+{
+ "schema": "galadh-excluded-runs/1",
+ "note": "Attempts excluded in full from every total in this repository. Reasons are summarized for readers.",
+ "runs": [
+  {
+   "date": "2026-09-20",
+   "kind": "early full-campaign attempt",
+   "status": "stopped and excluded",
+   "reason": "The test runtime was not prepared before the run."
+  },
+  {
+   "date": "2026-09-20",
+   "kind": "early full-campaign attempt",
+   "status": "stopped and excluded",
+   "reason": "The engine could not bound the clock error."
+  },
+  {
+   "date": "2026-09-20",
+   "kind": "early full-campaign attempt",
+   "status": "stopped and excluded",
+   "reason": "After a restart the test runtime pointed at the wrong prepared copy."
+  },
+  {
+   "date": "2026-09-20",
+   "kind": "early full-campaign attempt",
+   "status": "stopped and excluded",
+   "reason": "The B1 recovery test could not reach its starting state."
+  },
+  {
+   "date": "2026-09-20",
+   "kind": "full campaign",
+   "status": "stopped and excluded",
+   "reason": "A required contract observation was missing from the collected results."
+  },
+  {
+   "date": "2026-09-27",
+   "kind": "full campaign",
+   "status": "stopped and excluded",
+   "reason": "Windows denied a directory move during staging, and the change stayed uncertain."
+  },
+  {
+   "date": "2026-09-27",
+   "kind": "full campaign",
+   "status": "stopped and excluded",
+   "reason": "An empty telemetry file from a later test appeared among the measured files."
+  },
+  {
+   "date": "2026-09-27",
+   "kind": "full campaign",
+   "status": "stopped and excluded",
+   "reason": "Stored content was unavailable. The original I/O error was not kept."
+  },
+  {
+   "date": "2026-09-27",
+   "kind": "full campaign",
+   "status": "stopped and excluded",
+   "reason": "Two processes opened the same stored file at once."
+  },
+  {
+   "date": "2026-09-27",
+   "kind": "full campaign",
+   "status": "stopped and excluded",
+   "reason": "Two processes opened the same stored file during verification."
+  },
+  {
+   "date": "2026-09-28",
+   "kind": "full campaign",
+   "status": "stopped and excluded",
+   "reason": "A long request was interrupted during a recovery test."
+  },
+  {
+   "date": "2026-09-28",
+   "kind": "full campaign",
+   "status": "stopped and excluded",
+   "reason": "Windows stepped the system clock, which invalidated the time limits."
+  },
+  {
+   "date": "2026-09-28",
+   "kind": "diagnostic or optimization study",
+   "status": "stopped and excluded",
+   "reason": "The record of the build that ran did not match the expected build."
+  },
+  {
+   "date": "2026-09-28",
+   "kind": "diagnostic or optimization study",
+   "status": "stopped and excluded",
+   "reason": "A required local tool could not be opened."
+  },
+  {
+   "date": "2026-09-29",
+   "kind": "diagnostic or optimization study",
+   "status": "stopped and excluded",
+   "reason": "The measurement script lost its state when a service restarted."
+  },
+  {
+   "date": "2026-09-29",
+   "kind": "diagnostic or optimization study",
+   "status": "superseded before it ran",
+   "reason": "Replaced before it ran by a reliability fix."
+  },
+  {
+   "date": "2026-09-29",
+   "kind": "diagnostic or optimization study",
+   "status": "stopped and excluded",
+   "reason": "The local database process crashed, so the whole paired series was excluded."
+  },
+  {
+   "date": "2026-09-29",
+   "kind": "diagnostic or optimization study",
+   "status": "stopped and excluded",
+   "reason": "A result file was read while it was being written, so the whole series was excluded."
+  },
+  {
+   "date": "2026-09-29",
+   "kind": "diagnostic or optimization study",
+   "status": "stopped and excluded",
+   "reason": "The measurement script exhausted local network ports, so the whole series was excluded."
+  },
+  {
+   "date": "2026-09-29",
+   "kind": "full campaign",
+   "status": "superseded before it ran",
+   "reason": "Replaced before it ran by a reliability fix."
+  },
+  {
+   "date": "2026-09-29",
+   "kind": "full campaign",
+   "status": "superseded before it ran",
+   "reason": "Replaced before it ran by a repair of the measurement script."
+  }
+ ]
+}

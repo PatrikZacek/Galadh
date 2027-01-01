@@ -1,0 +1,73 @@
+{
+ "schema": "galadh-metrics/1",
+ "delta": "IAE minus baseline. Negative values mean IAE used less.",
+ "percent": "100 × (IAE − baseline) ÷ baseline. Unavailable when the baseline is zero.",
+ "metrics": [
+  {
+   "id": "machineFeedback",
+   "name": "Machine feedback time",
+   "unit": "ms",
+   "definition": "From the start of the request to the moment all machine reports are available and verified."
+  },
+  {
+   "id": "governanceNet",
+   "name": "Governance decision time",
+   "unit": "ms",
+   "definition": "From the start of the request to the final decision or the consumed approval, without the synthetic reviewer delay. Timer waits stay included."
+  },
+  {
+   "id": "governanceGross",
+   "name": "Governance time with reviewer delay",
+   "unit": "ms",
+   "definition": "The same interval including the synthetic reviewer delay."
+  },
+  {
+   "id": "syntheticHumanDelay",
+   "name": "Synthetic reviewer delay",
+   "unit": "ms",
+   "definition": "A scripted delay that stands in for a person. It is not a measured human."
+  },
+  {
+   "id": "validatorRuns",
+   "name": "Validators run",
+   "unit": "count",
+   "definition": "Completed builds, tests and checks. Source analysis is excluded."
+  },
+  {
+   "id": "validatorTime",
+   "name": "Validator container time",
+   "unit": "ms",
+   "definition": "Sum of container run times. Parallel time is added up."
+  },
+  {
+   "id": "controllerCpu",
+   "name": "Controller CPU",
+   "unit": "ms",
+   "definition": "CPU time of the controlling process only. Workers, database and validators are excluded."
+  },
+  {
+   "id": "nonValidatorTime",
+   "name": "Time outside validators",
+   "unit": "ms",
+   "definition": "Elapsed time when no validator was running. It overlaps controller CPU."
+  },
+  {
+   "id": "payloadBytes",
+   "name": "Payload written or copied",
+   "unit": "bytes",
+   "definition": "Writes and copies at the storage boundaries under test. It is not network or disk traffic."
+  },
+  {
+   "id": "cacheLookups",
+   "name": "Cache lookups",
+   "unit": "count",
+   "definition": "Requests to the computation cache. Evidence lookups are not included."
+  },
+  {
+   "id": "dispatches",
+   "name": "Work submissions",
+   "unit": "count",
+   "definition": "Physical work requests, including source analysis."
+  }
+ ]
+}
