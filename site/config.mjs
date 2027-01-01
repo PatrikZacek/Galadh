@@ -2,6 +2,7 @@ export const SITE = {
   base: '/Galadh/',
   url: 'https://patrikzacek.github.io/Galadh/',
   repository: 'https://github.com/PatrikZacek/Galadh',
+  license: 'https://github.com/PatrikZacek/Galadh/blob/main/License.md',
   demo: 'https://github.com/PatrikZacek/saifa-demo',
   // Feedback about this repository. Issues are public, so the page says so.
   feedback: 'https://github.com/PatrikZacek/Galadh/issues/new',

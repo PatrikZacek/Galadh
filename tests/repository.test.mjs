@@ -32,6 +32,17 @@ test('no file contains a local path, a secret or an email address other than the
   }
 });
 
+test('the license covers every data file except the recorded demonstration', () => {
+  const license = readFileSync(path.join(ROOT, 'License.md'), 'utf8');
+  const table = license.slice(license.indexOf('| Dataset | Files |'), license.indexOf('The same license covers'));
+  const covered = [...table.matchAll(/`([\w-]+\.\w+)`/g)].map((m) => m[1]);
+  assert.equal(covered.length, 11);
+  assert.deepEqual([...covered, 'saifa.json'].toSorted(), json('results/manifest.json').files.map((f) => f.file).toSorted());
+  assert.equal(SITE.license, `${SITE.repository}/blob/main/License.md`);
+  assert.ok(readdirSync(ROOT).includes('License.md'), 'the link needs the same capital letters');
+  for (const [file, link] of [['README.md', '](License.md)'], ['results/README.md', '](../License.md)']]) assert.ok(readFileSync(path.join(ROOT, file), 'utf8').includes(link), file);
+});
+
 test('each screenshot matches its entry in the index', () => {
   const { screenshots } = json('screenshots/index.json');
   assert.deepEqual(screenshots.map((s) => s.file).toSorted(), files('screenshots').filter((f) => f.endsWith('.webp')).map((f) => path.basename(f)).toSorted());

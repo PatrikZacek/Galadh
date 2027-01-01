@@ -4,6 +4,12 @@
 /** Wider than the fonts of Windows, macOS and Linux desktops, like the DejaVu Sans of a plain Ubuntu. */
 export const WIDE_FONT = 'Verdana, "DejaVu Sans", sans-serif';
 
+/**
+ * Loose letters in headings. A width in `ch` follows the digit zero, so a font with a narrow zero and wide letters breaks a
+ * heading that fits with the usual fonts. This gives the same result on every computer.
+ */
+export const LOOSE_HEADINGS = '@media (min-width: 960px) { .slide:not(.cover) h2 { letter-spacing: .02em !important; } }';
+
 // Runs in the page. Pictures inside .crop and .crop-view are cut on purpose, so only their frames count.
 const MEASURE = `(async (wide) => {
   await document.fonts.ready;
@@ -44,14 +50,15 @@ const MEASURE = `(async (wide) => {
 })`;
 
 /** Opens each slide by its own address and returns what does not fit. */
-export async function measureDeck(browser, url, { width, height, font, oversized }) {
+export async function measureDeck(browser, url, { width, height, font, css, oversized }) {
   const page = await browser.page({ width, height });
   const wide = width >= 960;
-  const label = `${width} x ${height}${font ? ', wide font' : ''}`;
+  const label = `${width} x ${height}${font ? ', wide font' : ''}${css ? ', loose headings' : ''}`;
   const found = [];
   for (let n = 1; n <= (wide ? 12 : 1); n++) {
     await page.goto(`${url}pitch/?fit=${n}#slide-${n}`);
     if (font) await page.evaluate(`document.documentElement.style.setProperty('--font', ${JSON.stringify(font)})`);
+    if (css) await page.evaluate(`document.head.append(Object.assign(document.createElement('style'), { textContent: ${JSON.stringify(css)} }))`);
     if (oversized === n) await page.evaluate(`document.querySelector('#slide-${n} .inner').insertAdjacentHTML('beforeend', '<div id="oversized" class="oversized" style="flex:none;width:3000px;height:900px"></div>')`);
     const { slide, problems } = await page.evaluate(`${MEASURE}(${wide})`);
     if (wide && slide !== `slide-${n}`) problems.push(`slide-${n}: ${slide} is shown instead`);

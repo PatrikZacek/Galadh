@@ -21,7 +21,7 @@ export function home() {
     path: '', title: 'Galadh · CI/CD for teams building with AI agents', description: 'Galadh identifies what each change affects, runs the builds and tests that need fresh results, and verifies the version it deploys.', wide: true,
     body: `<section class="hero"><div><h1>CI/CD for teams building with AI agents.</h1>
 <p class="lead">AI agents can write code faster than teams can review it. Galadh identifies what each change affects, runs the builds and tests that need fresh results, and verifies the version it deploys.</p><p class="lead strong">Every release comes with an explanation.</p>
-<p class="actions"><a class="button" href="${url('saifa/')}#ship-1">Follow the two pull requests</a><a class="button quiet" href="${url('experiments/')}">See the measurements</a></p></div>
+<p class="actions"><a class="button" href="${url('saifa/')}">Follow the two pull requests</a><a class="button quiet" href="${url('experiments/')}">See the measurements</a></p></div>
 <aside class="proof" aria-labelledby="proof-title"><h2 id="proof-title">Recorded local SAIFA demo · PR #11 and release 9</h2><ul>${proof.map(([value, label, target]) => `<li><a href="${target}"><b>${value}</b><span>${label}</span></a></li>`).join('')}</ul></aside></section>
 
 <section class="question" id="one-line"><div><h2>An agent changed one line. Should it ship?</h2><p>We introduced this mistake on purpose, in <a href="${SITE.demo}/pull/12">pull request #12</a>. SAIFA sends mobile robots between a stockroom and a production line. The shorter line stops asking whether a robot is online, so a robot that lost its connection counts as available and the next crate waits for it.</p></div>

@@ -1,5 +1,6 @@
 import { json, text } from '../../lib/dataset.mjs';
 import { markdown } from '../../lib/html.mjs';
+import { SITE } from '../config.mjs';
 import { page, url } from '../layout.mjs';
 
 export const REPORTS = [
@@ -28,7 +29,7 @@ export function experiments() {
 <div class="table" tabindex="0"><table><thead><tr><th scope="col">Stage</th><th scope="col" class="num">Requirements</th><th scope="col" class="num">New evidence</th><th scope="col" class="num">Reused evidence</th></tr></thead><tbody>${json('results/saifa.json').evaluations.map((e) => `<tr><td>${e.label}</td><td class="num">${e.requirements.total}</td><td class="num">${e.requirements.new}</td><td class="num">${e.requirements.reused}</td></tr>`).join('')}</tbody></table></div>
 <p><a href="${url('saifa/')}#reuse-1">Inspect each requirement</a></p></section>
 <section id="reports"><h2>Reports</h2><ul class="reports">${REPORTS.map(([id, , title, what]) => `<li><a href="${url(`experiments/${id}/`)}">${title}</a><span>${what}</span></li>`).join('')}</ul></section>
-<section id="downloads"><h2>Data files</h2><p>The transformation from the private archive is described in the <a href="${url('data/manifest.json')}">manifest</a>, together with checksums. You can also <a href="${url('experiments/data/')}">browse every measured pair</a>.</p><div class="table" tabindex="0"><table><thead><tr><th scope="col">File</th><th scope="col" class="num">Rows</th><th scope="col" class="num">Size</th><th scope="col">SHA-256</th></tr></thead><tbody>${files.map((f) => `<tr><td><a href="${url(`data/${f.file}`)}" download>${f.file}</a></td><td class="num">${f.rows}</td><td class="num">${kb(f.bytes)}</td><td><code>${f.sha256.slice(0, 16)}…</code></td></tr>`).join('')}</tbody></table></div></section>`,
+<section id="downloads"><h2>Data files</h2><p>The transformation from the private archive is described in the <a href="${url('data/manifest.json')}">manifest</a>, together with checksums. You can also <a href="${url('experiments/data/')}">browse every measured pair</a>.</p><p>The experimental datasets below are licensed under CC BY 4.0. <code>saifa.json</code>, the recorded SAIFA demonstration, and the manifest are not. <a href="${SITE.license}">Read the license and the list of covered files</a>.</p><div class="table" tabindex="0"><table><thead><tr><th scope="col">File</th><th scope="col" class="num">Rows</th><th scope="col" class="num">Size</th><th scope="col">SHA-256</th></tr></thead><tbody>${files.map((f) => `<tr><td><a href="${url(`data/${f.file}`)}" download>${f.file}</a></td><td class="num">${f.rows}</td><td class="num">${kb(f.bytes)}</td><td><code>${f.sha256.slice(0, 16)}…</code></td></tr>`).join('')}</tbody></table></div></section>`,
   });
 }
 

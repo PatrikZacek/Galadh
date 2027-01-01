@@ -11,6 +11,8 @@
 | [saifa.json](saifa.json) | The SAIFA demonstration: steps, requirements and times |
 | [manifest.json](manifest.json) | Size, row count and SHA-256 of each file |
 
+The experimental datasets are available under CC BY 4.0. That license does not cover `saifa.json`, `manifest.json` or this README. [License.md](../License.md) names every covered file and gives a suggested credit.
+
 ## Fields of an observation
 
 | Field | Meaning |
