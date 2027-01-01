@@ -48,7 +48,7 @@ npm test          # also proves that damaged data is detected
 npm run preview   # builds the site and serves it at http://127.0.0.1:4173/Galadh/
 ```
 
-`npm run check` also opens the site in Chrome or Edge and tests it at four screen sizes. Set `CHROME_PATH` if the browser is not found.
+`npm run check` also opens the site in Chrome or Edge and tests it at four screen sizes. Every slide is measured twice, with the local font and with a wider one, because Linux often has a wider system font. Set `CHROME_PATH` if the browser is not found.
 
 | To change | Edit | Then run |
 |---|---|---|

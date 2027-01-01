@@ -2,6 +2,7 @@
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import path from 'node:path';
 import { ROOT, json, parseCsv } from '../lib/dataset.mjs';
+import { measureDeck, WIDE_FONT } from './deck-fit.mjs';
 import { SITE } from '../site/config.mjs';
 import { launch, wait } from './browser.mjs';
 import { serve } from './serve.mjs';
@@ -154,13 +155,23 @@ try {
       const outside = await page.evaluate(`[...document.querySelectorAll('.deck a')].filter((a) => a.href.startsWith('${SITE.url}')).map((a) => a.href)`);
       check(!outside.length, `deck: links leave the preview for the public site: ${outside.join(', ')}`);
       for (let n = 1; n <= 12; n++) { await page.goto(`${server.url}pitch/?v=${n}#slide-${n}`); check(await at() === `slide-${n}`, `deck: direct link to slide ${n}`); }
-      const cut = await page.evaluate(`[...document.querySelectorAll('.slide')].filter((s) => { s.style.display = 'block'; const i = s.querySelector('.inner'); const over = i.scrollHeight > i.clientHeight + 1 || i.scrollWidth > i.clientWidth + 1; s.style.display = ''; return over; }).map((s) => s.id)`);
-      check(!cut.length, `deck: content does not fit on ${cut.join(', ')}`);
       const pdf = await page.evaluate(`fetch('${server.url}pitch/Galadh-Pitch-Deck.pdf').then(async (r) => [r.status, (await r.arrayBuffer()).byteLength])`);
       check(pdf[0] === 200 && pdf[1] > 50000, 'deck: PDF download');
       clean(page, 'deck');
     },
+    // One slide at a time from 960 px, one long column below. The wide font shows on every computer what a visitor without the usual fonts sees.
+    ...[[1440, 900], [1366, 768], [960, 768], [959, 768], [768, 1024], [390, 844]].flatMap(([width, height]) => [undefined, WIDE_FONT].map((font) => async () => {
+      for (const problem of await measureDeck(browser, server.url, { width, height, font })) check(false, problem);
+    })),
+    // The measurement has to notice a slide that is too large, otherwise a pass means nothing.
+    async () => {
+      for (const [width, height] of [[1440, 900], [390, 844]]) {
+        const found = await measureDeck(browser, server.url, { width, height, oversized: 1 });
+        check(found.some((f) => f.includes('slide-1:') && f.includes('oversized')) && found.every((f) => f.includes('slide-1:') || f.includes('the page is')), `deck at ${width} px: an oversized element was not reported: ${found.join('; ')}`);
+      }
+    },
   ].map((run) => run()));
+  console.log('Checked every slide at 1440, 1366, 960, 959, 768 and 390 px, with the local font and a wide one.');
   console.log('Checked the walkthrough, zoom, charts, filters, downloads, recalculation and deck.');
 } finally {
   await browser.close();

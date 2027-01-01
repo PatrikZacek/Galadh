@@ -41,14 +41,14 @@ function assurance(e) {
 }
 
 /** Influence graph, execution plan, assurance graph and decision, from left to right. */
-export function trace(number, caption) {
+export function trace(number, caption, next) {
   const e = evaluation(number);
   const no = e.requirements.items.filter((r) => r.state === 'contradicted').length;
   const stage = (question, name, content) => `<li><p class="ask">${question}</p><p class="term">${name}</p>${content}</li>`;
   return `<figure class="trace"><ol>${stage('What can it reach?', 'Influence graph', `${influence(number)}<p>${e.affectedComponents.length} of ${COMPONENTS.length} components. Arrows point to the component that uses the other one.</p>`)}
 ${stage('What has to run?', 'Execution plan', plan(e))}
 ${stage(`Is every requirement met?`, 'Assurance graph', assurance(e))}
-${stage('Can it ship?', 'Release decision', `<p class="answer">${verdict(!no, no ? 'Refused' : 'Accepted')}</p><p>${no ? `${no} of ${e.requirements.total} requirements are contradicted. One would be enough.` : `All ${e.requirements.total} requirements are supported.`}</p><p>${e.secondsToDecision} s after the pull request was opened.</p>`)}</ol>${caption ? `<figcaption>${caption}</figcaption>` : ''}</figure>`;
+${stage('Can it ship?', 'Release decision', `<p class="answer">${verdict(!no, no ? 'Refused' : 'Accepted')}</p><p>${no ? `${no} of ${e.requirements.total} requirements are contradicted. One would be enough.` : `All ${e.requirements.total} requirements are supported.`}</p><p>${e.secondsToDecision} s after the pull request was opened.</p>${next ? `<p>${next}</p>` : ''}`)}</ol>${caption ? `<figcaption>${caption}</figcaption>` : ''}</figure>`;
 }
 
 /** All requirements of an evaluation with the origin of their evidence. */
