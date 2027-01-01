@@ -36,4 +36,4 @@ body.bare main { max-width: none; padding: 0; } body.bare .bottom { display: non
 .slide .price { color: var(--soft); font-size: 1.75cqw; margin-top: .9cqw; }
 @media screen and (max-width: 959px) { .slide .price { font-size: 1rem; margin-top: .8rem; } }
 @media screen and (min-width: 960px), print { #slide-9 .two p { margin-bottom: 0; } #slide-9 .path { margin-top: 2cqw; } #slide-8 .sub { margin-bottom: 1.2cqw; } }
-@media screen and (min-width: 960px), print { #slide-9 h2 { margin-bottom: 1.8cqw; } #slide-9 h3 { margin-bottom: .35em; } #slide-9 .path li { padding: 1cqw 1.3cqw; } #slide-9 .result { margin-top: .9cqw; } #slide-4 h2 { margin-bottom: 1.5cqw; } }
+@media screen and (min-width: 960px), print { #slide-9 h2 { margin-bottom: 1.8cqw; } #slide-9 h3 { margin-bottom: .35em; } #slide-9 .path li { padding: 1cqw 1.3cqw; } #slide-9 .result { margin-top: .9cqw; } #slide-4 h2 { margin-bottom: 1.5cqw; max-width: none; } }

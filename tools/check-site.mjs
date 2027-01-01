@@ -2,7 +2,7 @@
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import path from 'node:path';
 import { ROOT, json, parseCsv } from '../lib/dataset.mjs';
-import { measureDeck, WIDE_FONT } from './deck-fit.mjs';
+import { LOOSE_HEADINGS, measureDeck, WIDE_FONT } from './deck-fit.mjs';
 import { SITE } from '../site/config.mjs';
 import { launch, wait } from './browser.mjs';
 import { serve } from './serve.mjs';
@@ -101,6 +101,110 @@ try {
       check(await page.evaluate("!document.querySelector('dialog').open && document.activeElement.matches('[data-zoom]')"), 'zoom: Escape closes it and returns the focus');
       clean(page, 'walkthrough');
     },
+    // The main action on Home opens the introduction. Links to a step keep going to the step.
+    ...[[1440, 900], [390, 844]].map(([width, height]) => async () => {
+      const page = await browser.page({ width, height });
+      const where = `demo entry at ${width} px`;
+      const view = () => page.evaluate("(() => { const walk = document.querySelector('.walk'); const box = (s) => document.querySelector(s).getBoundingClientRect(); return { path: location.pathname + location.hash, scroll: scrollY, step: document.querySelector('.step.active')?.id, title: box('h1').top >= 0 && box('h1').bottom <= innerHeight, order: !!walk && box('h1').bottom <= box('.notice').top && box('.notice').bottom <= box('.stories').top && box('.stories').bottom <= box('.step.active').top, stories: [...document.querySelectorAll('.stories a')].filter((a) => a.checkVisibility()).length }; })()");
+      const go = async (script) => { await page.evaluate(script); await wait(500); };
+      const intro = async (what) => { const v = await view(); check(v.path === '/Galadh/saifa/' && v.scroll === 0 && v.step === 'ship-1' && v.title && v.order && v.stories === 3, `${where}, ${what}: ${JSON.stringify(v)}`); };
+      const step = async (id, what) => { const v = await view(); check(v.path === `/Galadh/saifa/#${id}` && v.step === id && v.scroll > 0, `${where}, ${what}: ${JSON.stringify(v)}`); };
+      await page.goto(server.url);
+      await go("[...document.querySelectorAll('.hero a')].find((a) => a.textContent === 'Follow the two pull requests').click()");
+      await intro('from Home');
+      check(await page.evaluate("document.querySelector('.notice').textContent.includes('simulator')"), `${where}: the simulator is disclosed`);
+      await go('location.reload()');
+      await intro('after a reload');
+      await go("document.querySelector('[data-go=\"1\"]').click()");
+      await step('ship-2', 'Next');
+      await go('history.back()');
+      check((await view()).step === 'ship-1', `${where}: Back to the first step`);
+      await go('history.forward()');
+      await step('ship-2', 'Forward');
+      await go('history.go(-2)');
+      check(await page.evaluate('location.pathname') === '/Galadh/', `${where}: Back to Home`);
+      for (const id of ['ship-1', 'ship-3', 'ship-8', 'reject-3', 'reuse-1', 'reuse-2']) {
+        await page.goto(`${server.url}saifa/?entry=${id}#${id}`);
+        for (const what of ['direct link', 'reload']) {
+          const v = await page.evaluate("[document.querySelector('.step.active').id, location.hash, scrollY > 0]");
+          check(v[0] === id && v[1] === `#${id}` && v[2], `${where}: ${what} to ${id}, ${v}`);
+          if (what === 'direct link') await go('location.reload()');
+        }
+      }
+      await page.goto(`${server.url}saifa/?entry=end#ship-8`);
+      await page.press('ArrowRight');
+      await wait(200);
+      check(await page.evaluate("document.querySelector('.step.active').id") === 'reject-1', `${where}: the last step of the fix leads to the regression`);
+      await page.press('ArrowLeft');
+      await wait(200);
+      check(await page.evaluate("document.querySelector('.step.active').id") === 'ship-8', `${where}: the left arrow key returns to the fix`);
+      clean(page, where);
+      await page.close();
+    }),
+    // Every JSON export names the published file its rows come from, and the rows can be calculated again from that file.
+    async () => {
+      const page = await browser.page();
+      await page.goto(`${server.url}experiments/?v=source`);
+      await wait(400);
+      await page.evaluate("(() => { const create = URL.createObjectURL; URL.createObjectURL = (blob) => { window.saved = blob.text(); return create(blob); }; HTMLAnchorElement.prototype.click = () => {}; })()");
+      const choose = (id, values) => page.evaluate(`(() => { const inputs = [...document.querySelectorAll('#${id} select')]; ${JSON.stringify(values)}.forEach((v, i) => { inputs[i].value = v; inputs[i].dispatchEvent(new Event('change')); }); return inputs.map((i) => i.value).join(); })()`);
+      const download = (id, type) => page.evaluate(`(() => { [...document.querySelectorAll('#${id} button')].find((b) => b.textContent === 'Download ${type}').click(); return window.saved; })()`);
+      // Returns the payload, or the reason why this is not the expected data file.
+      const read = async (address, file) => {
+        const [status, type, body] = await page.evaluate(`fetch(${JSON.stringify(address)}).then(async (r) => [r.status, r.headers.get('content-type'), await r.text()])`);
+        if (status !== 200 || !type.includes('json') || body.trimStart().startsWith('<')) return { problem: `${address} answers ${status} ${type}` };
+        const data = JSON.parse(body);
+        return JSON.stringify(data) === JSON.stringify(json(`results/${file}`)) ? { data } : { problem: `${address} differs from results/${file}` };
+      };
+      const close = (a, b) => a === b || Math.abs(a - b) <= 1e-9 * Math.max(1, Math.abs(a), Math.abs(b));
+      const pairs = (rows, metric) => { const known = rows.filter((r) => typeof r.metrics[metric].iae === 'number'); return { pairs: known.length, missing: rows.length - known.length, iae: known.reduce((n, r) => n + r.metrics[metric].iae, 0), baseline: known.reduce((n, r) => n + r.metrics[metric].baseline, 0) }; };
+      const again = {
+        'observations.json': (row, { rows }, id, filters) => {
+          if (id === 'slower') return rows.find((r) => r.id === row.pair_id)?.metrics[row.metric];
+          const track = { b0: 'fixed-p1', b1: 'governance' }[id] ?? filters.track;
+          return pairs(rows.filter((r) => r.campaign === row.campaign && r.pass === row.pass && r.track === track), row.metric);
+        },
+        'history-scaling.json': (row, { rows }) => rows.find((r) => r.completedCandidates === row.completed_changes)?.[row.measure],
+        'allocations.json': (row, { rows }) => { const r = rows.find((e) => e.operation === row.operation && e.payloadMiB === row.file_size_mib); return r && { after: r.after, before: r.before }; },
+      };
+      const cases = [
+        ['b0', 'observations.json', ['governance-step-5', '2'], 1], ['b0', 'observations.json', ['all', 'all'], 8], ['b1', 'observations.json', ['all', '1'], 4],
+        ['slower', 'observations.json', ['governance-step-5', 'governance', '2', 'all'], 25], ['slower', 'observations.json', ['r6', 'fixed-p1', '1', 'slower']],
+        ['work', 'observations.json', ['governance', 'step-5', 'all'], 2], ['cpu', 'observations.json', ['fixed-p1', 'all', '2'], 4],
+        ['scaling', 'history-scaling.json', ['databaseCommands']], ['scaling', 'history-scaling.json', ['rowsRead']],
+        ['storage', 'allocations.json', ['16']], ['storage', 'allocations.json', ['1']],
+      ];
+      for (const [id, file, filters, count] of cases) {
+        const where = `export of ${id} (${filters})`;
+        check(await choose(id, filters) === filters.join(), `${where}: the filters are set`);
+        const saved = JSON.parse(await download(id, 'JSON'));
+        const csv = parseCsv(await download(id, 'CSV'));
+        check(Object.keys(saved).join() === 'chart,filters,source,rows', `${where}: keys ${Object.keys(saved)}`);
+        check(Object.values(saved.filters).map(String).toSorted().join() === filters.toSorted().join(), `${where}: filters ${JSON.stringify(saved.filters)}`);
+        check(saved.rows.length > 0 && (!count || saved.rows.length === count), `${where}: ${saved.rows.length} rows`);
+        check(saved.source === `${server.url}data/${file}`, `${where}: source ${saved.source} is not data/${file}`);
+        const { data, problem } = await read(saved.source, file);
+        check(!problem, `${where}: source ${problem}`);
+        for (const row of data ? saved.rows : []) {
+          const expected = again[file](row, data, id, saved.filters);
+          check(expected && Object.entries(expected).every(([key, value]) => close(row[key], value)), `${where}: ${JSON.stringify(row)} does not follow from ${file}`);
+        }
+        check(csv.length === saved.rows.length && saved.rows.every((row, i) => Object.entries(row).every(([key, value]) => (typeof value === 'number' ? Number(csv[i][key]) === value : csv[i][key] === String(value ?? '')))), `${where}: CSV and JSON differ`);
+        if (id === 'b0' && count === 1) {
+          const [row] = saved.rows;
+          check(row.pairs === 15 && row.missing === 0 && row.unit === 'ms' && (row.iae / 1000).toFixed(2) === '236.24' && (row.baseline / 1000).toFixed(2) === '335.11' && row.difference_percent.toFixed(2) === '-29.50', `${where}: ${JSON.stringify(row)}`);
+        }
+      }
+      // The folder that older exports named, and a page that answers with HTML, must not pass as a source.
+      for (const address of ['data/', 'experiments/']) {
+        const { problem } = await read(server.url + address, 'observations.json');
+        check(problem?.includes(' answers '), `export source: ${address} was accepted`);
+      }
+      // The page asks for that folder on purpose, so its 404 is expected here.
+      page.errors.splice(0, page.errors.length, ...page.errors.filter((e) => e !== `404 ${server.url}data/`));
+      clean(page, 'export source');
+      console.log(`Checked the source of ${cases.length} JSON exports.`);
+    },
     async () => {
       const page = await browser.page();
       await page.goto(`${server.url}experiments/`);
@@ -160,9 +264,10 @@ try {
       clean(page, 'deck');
     },
     // One slide at a time from 960 px, one long column below. The wide font shows on every computer what a visitor without the usual fonts sees.
-    ...[[1440, 900], [1366, 768], [960, 768], [959, 768], [768, 1024], [390, 844]].flatMap(([width, height]) => [undefined, WIDE_FONT].map((font) => async () => {
+    ...[[1440, 900], [1366, 768], [1363, 936], [960, 768], [959, 768], [768, 1024], [390, 844]].flatMap(([width, height]) => [undefined, WIDE_FONT].map((font) => async () => {
       for (const problem of await measureDeck(browser, server.url, { width, height, font })) check(false, problem);
     })),
+    async () => { for (const problem of await measureDeck(browser, server.url, { width: 1363, height: 936, font: WIDE_FONT, css: LOOSE_HEADINGS })) check(false, problem); },
     // The measurement has to notice a slide that is too large, otherwise a pass means nothing.
     async () => {
       for (const [width, height] of [[1440, 900], [390, 844]]) {
@@ -171,8 +276,8 @@ try {
       }
     },
   ].map((run) => run()));
-  console.log('Checked every slide at 1440, 1366, 960, 959, 768 and 390 px, with the local font and a wide one.');
-  console.log('Checked the walkthrough, zoom, charts, filters, downloads, recalculation and deck.');
+  console.log('Checked every slide at 1440, 1366, 1363, 960, 959, 768 and 390 px, with the local font and a wide one, and at 1363 px with loose headings.');
+  console.log('Checked the demo entry, walkthrough, zoom, charts, filters, downloads, recalculation and deck.');
 } finally {
   await browser.close();
   server.close();

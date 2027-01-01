@@ -24,7 +24,8 @@ function render(moved) {
 }
 const go = (change) => { const target = ids[current() + change]; if (target) location.hash = target; };
 controls.addEventListener('click', (event) => { if (event.target.dataset.go) go(Number(event.target.dataset.go)); });
-addEventListener('hashchange', () => { if (ids.includes(location.hash.slice(1))) render(true); });
+// The address without a step is the introduction with the first step. Back can return to it, and the browser restores the position.
+addEventListener('hashchange', () => { const id = location.hash.slice(1); if (!id || ids.includes(id)) render(Boolean(id)); });
 addEventListener('keydown', (event) => {
   if (event.altKey || event.ctrlKey || event.metaKey || document.querySelector('dialog[open]') || event.target.closest('pre, .table, input, select')) return;
   if (event.key === 'ArrowRight') go(1);

@@ -66,6 +66,10 @@ Publishing is manual: run the **Publish site** workflow from `main`.
 
 The engine and the portal are private. This repository contains explanations, images, published measurements and the code of this site. It does not grant a license to Galadh or its engine.
 
+## License
+
+The 11 experimental datasets named in [License.md](License.md) are available under CC BY 4.0. The site, tools, deck, screenshots and the recorded SAIFA demonstration have separate terms in the same file. All other rights are reserved.
+
 ## Become a design partner
 
 Working prototype. Seeking first design partners.
